@@ -1,0 +1,10 @@
+# Changelog
+
+## Unreleased — Phase II source distribution
+
+- Preserves the reviewed CSS and manifests for 21 editions plus Titanium Deck and Column Measure.
+- Exposes the Apple build bases as ordinary source inputs, rather than requiring a private history tag.
+- Adds a dependency-free reproducible Python build with archive read-back, a fictional bilingual demo and a maintainer guide.
+- Includes the project's MIT notice with its original source and every independently installable theme.
+
+No public release tag or community-market submission is implied by this snapshot.

@@ -1,0 +1,93 @@
+/* The white window is the instrument. Gel is reserved for an action or a choice.
+   2000–02 Aqua controls interpreted in Obsidian's real fields, sheets and menus.
+   All optics are fixed to their surface: no overlay, flash, blur filter or animation. */
+body.theme-light {
+ --aq2-casing: #edf0f3; --aq2-sheet:#fffefb; --aq2-ink:#1a2735; --aq2-key:#004579;
+ --aq2-stripe: repeating-linear-gradient(180deg,#fff9 0 1px,#a4b4c02f 1px 2px,transparent 2px 4px);
+ --aq2-ceramic:linear-gradient(180deg,#fff 0%,#f3f5f6 44%,#dce0e4 56%,#eceff1 91%,#fafbfc);
+ --aq2-gel:linear-gradient(180deg,#effaff 0%,#bcddf7 18%,#8fc5ec 45%,#5ca5d9 49%,#85c8f4 81%,#cdefff 100%);
+ --aq2-dip:linear-gradient(180deg,#6eabd3 0%,#a2d7f4 55%,#c3eafb 100%);
+ --aq2-edge:#8999a7; --aq2-ring:#0966a6; --aq2-hair:#abb6bf; --aq2-menu:#fffffff7;
+ --aqua-sheet:var(--aq2-sheet); --aqua-heading:#182432; --aqua-rail:#e9eef1;
+ --aqua-skin:linear-gradient(90deg,#eff2f4 0%,#e9edf0 74%,#e7ecf0);
+ --aqua-case:var(--aq2-casing); --aqua-cap:var(--aq2-ceramic); --aqua-stripe:var(--aq2-stripe);
+ --aqua-lens:var(--aq2-gel); --aqua-lens-pressed:var(--aq2-dip);
+ --menu-background:var(--aq2-menu); --menu-border-color:var(--aq2-edge); --menu-radius:6px;
+ --modal-background:var(--aq2-sheet); --background-modifier-form-field:#fff;
+ --search-input-radius:24px; --background-modifier-border-focus:var(--aq2-ring);
+}
+body.theme-light .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-container{
+ background:var(--aqua-skin);
+}
+body.theme-light .workspace-split:is(.mod-left-split,.mod-right-split) :is(.nav-files-container,.workspace-leaf-content[data-type="outline"] .view-content){background:transparent;}
+body.theme-light .workspace-ribbon.mod-left {box-shadow:inset -1px 0 #9daab482;}
+body.theme-light :is(.search-input-container input,.prompt-input-container input.prompt-input,.setting-item-control input[type="search"]) {
+ color:var(--aq2-ink); background:linear-gradient(180deg,#d9e0e4 0px,#f8fafb 2px,#fff 6px,#fff 83%,#f3f6f8);
+ border:1px solid var(--aq2-edge); border-radius:24px; box-shadow:inset 0 1px 2px #47586c3b,0 1px #fffe;
+}
+body.theme-light .prompt-input-container input.prompt-input {height:36px; margin-block:6px; padding-inline:18px;}
+body.theme-light .prompt-input-container {background:var(--aq2-stripe),var(--aq2-ceramic); padding-inline:10px;}
+body.theme-light :is(.search-input-container input,.prompt-input-container input.prompt-input,.setting-item-control input[type="search"]):focus {
+ outline:2px solid var(--aq2-ring); outline-offset:1px;
+ box-shadow:0 0 0 4px #badaf6,inset 0 1px 2px #42577448; background-color:white;
+}
+body.theme-light :is(.menu,.suggestion-container,.prompt) {border:1px solid var(--aq2-edge); border-radius:7px; background-color:var(--aq2-menu);box-shadow:0 5px 16px #22384b2f,0 1px 2px #25384e29;}
+body.theme-light :is(.menu-item.selected:not(.is-disabled),.suggestion-item.is-selected,.vertical-tab-nav-item.is-active){
+ color:#092640; background:#acd4f1 var(--aq2-gel); box-shadow:inset 0 1px #d3ebfa,inset 0 -1px #679ec5; border-radius:4px;
+}
+body.theme-light .menu-item.selected:not(.is-disabled) :is(.menu-item-title,.menu-item-icon,.menu-item-shortcut){color:inherit;}
+body.theme-light .menu-separator {border-color:#aab8c66b;}
+body.theme-light .modal.mod-settings :is(.vertical-tab-header,.vertical-tab-content-container){background-color:var(--aq2-sheet);}
+body.theme-light .modal.mod-settings .vertical-tab-header {background:var(--aq2-stripe),linear-gradient(90deg,#f2f5f6,#e7edf1);border-inline-end:1px solid var(--aq2-hair);}
+body.theme-light .modal.mod-settings .vertical-tab-header-group-title {color:#4d5c68;letter-spacing:.035em;}
+body.theme-light .modal.mod-settings .setting-item {border-color:#d9dfe3;}
+body.theme-light .modal.mod-settings :is(button:not(.clickable-icon),select,.dropdown) {
+ border:1px solid var(--aq2-edge);border-radius:999px;background-color:#edf1f4;background-image:var(--aq2-ceramic);color:var(--aq2-ink);box-shadow:inset 0 1px #fff,0 1px 1px #23333d24;
+}
+body.theme-light .modal.mod-settings button.mod-cta:not(:disabled) {background-image:var(--aq2-gel);}
+body.theme-light .modal.mod-settings :is(button:not(:disabled),.dropdown):active {background-image:var(--aq2-dip);}
+body.theme-light .modal.mod-settings :is(button,select,.checkbox-container):focus-visible {outline:2px solid var(--aq2-ring);outline-offset:2px;}
+body.theme-light .checkbox-container.is-enabled {background:var(--aq2-gel);box-shadow:inset 0 0 0 1px #6290af;}
+body.theme-light .checkbox-container.is-enabled::after {background:white;box-shadow:0 0 0 1px #587e98;}
+body.theme-light .mod-right-split [data-type="outline"] .tree-item-self.is-active{background:transparent;color:#12446c;font-weight:700;box-shadow:none;}
+body.theme-light .mod-right-split [data-type="outline"] .tree-item-self.is-active .tree-item-inner{border:0;margin:0;padding:0;}
+body.theme-light .mod-right-split [data-type="outline"] .tree-item-self:hover{background:#cbd5dd66;}
+@media(forced-colors:active),(prefers-contrast:more){body.theme-light{--aq2-stripe:none;--aq2-gel:none;--aq2-dip:none;--aq2-ceramic:none;} body.theme-light :is(.search-input-container input,.menu,.modal.mod-settings button){box-shadow:none;}}
+
+/* 0.2.1: dry paper beneath two moulded optical navigator plates.
+   The return changes direction at the spine; the body of each plate uses identical pigment.
+   No filter or veil in front of text. The grip, not the entire tray, is glossy. */
+@media (forced-colors:none) and (prefers-contrast:no-preference) {
+ body.theme-light:not(.is-mobile) {
+  --aq-tray:linear-gradient(to bottom,#e4f3f9 0,#eaf6fb 34px,#f0f8fb 84px,#eaf4f8 54%,#deecf3 100%);
+  --aq-bridge:linear-gradient(to bottom,#f9fdff 0%,#e5f5fc 12%,#c5e4f3 44%,#a2c5d9 48%,#bad4e1 51%,#d4ebf6 89%,#ecf8fc 100%);
+  --aq-glass-key:linear-gradient(to bottom,#e1f5ff 0,#c2e8fc 13%,#91c9ee 46%,#67a8d4 49%,#8bc3e5 76%,#caeaf9 100%);
+ }
+ body.theme-light:not(.is-mobile) .workspace-split.mod-left-split {--aq-return:to left;}
+ body.theme-light:not(.is-mobile) .workspace-split.mod-right-split {--aq-return:to right;}
+ body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-container {
+  background-color:#e7f3f9;
+  background-image:linear-gradient(var(--aq-return),#7496aa 0px,#b6d1de 1px,#faffff 2px,#f3fcff 3px,#bdd6e4 4px,rgba(198,225,239,.32) 6px,transparent 9px),var(--aq-tray);
+  border-inline:0;
+ }
+ body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-container :is(.workspace-leaf,.workspace-leaf-content,.view-content,.nav-files-container){
+  background:transparent;
+ }
+ body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-header-container,
+ body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-leaf-content:is([data-type="file-explorer"],[data-type="outline"]) > .nav-header {
+  background:linear-gradient(to bottom,#fff9 0px,transparent 2px),var(--aq-bridge);
+  box-shadow:inset 0 1px #f8fdff,inset 0 -1px #789aad,0 1px #fff;
+ }
+ body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-header.is-active .workspace-tab-header-inner,
+ body.theme-light:not(.is-mobile) .mod-left-split .nav-file-title.is-active {
+  background:var(--aq-glass-key);color:#092e48;
+  box-shadow:inset 0 0 0 1px #719bb5,inset 0 2px #eaf9ff,inset 0 -2px #cdebf9,0 1px #fff;
+ }
+ body.theme-light:not(.is-mobile):not(.is-focused) .mod-left-split .nav-file-title.is-active {
+  background:linear-gradient(to bottom,#ecf4f8,#d6e5ed 45%,#c7d8e3 51%,#deebf2);color:#304655;
+  box-shadow:inset 0 0 0 1px #9cb1bf,inset 0 2px #fcffff,0 1px #fff;
+ }
+ body.theme-light:not(.is-mobile) .mod-right-split .workspace-leaf-content[data-type="outline"] .tree-item-self.is-active .tree-item-inner {
+  color:#12496a;text-decoration:underline;text-decoration-color:#79a5bc;text-underline-offset:.2em;
+ }
+}

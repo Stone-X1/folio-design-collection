@@ -1,0 +1,217 @@
+/* Folio / The Design Collection / I: Apple Years · Graphite Register
+   Light edition. The form comes from molded graphite and silver-grey
+   equipment. A single fold defines the section; no brushed direction map,
+   brushed-metal application chrome, or simulated noise. */
+body.theme-light {
+  --graphite-ink: #25282b;
+  --graphite-secondary: #454a50;
+  --graphite-quiet: #535960;
+  --graphite-paper: #fffefa;
+  --graphite-rail: #e8e8e6;
+  --graphite-dark-rail: #d8dbda;
+  --graphite-edge: #9ca1a3;
+  --graphite-edge-soft: #bfc3c1;
+  --graphite-hinge: #72797e;
+  --graphite-action: #293949;
+  --graphite-active: #cbd0d3;
+  --graphite-input: #fafaf7;
+  --graphite-base: #e4e6e5;
+  --graphite-fill: #f5f5f2;
+  --graphite-focus: #344958;
+  --graphite-cap: linear-gradient(to bottom,#fbfcfb 0%,#e9ebea 47%,#d2d6d5 50%,#e1e4e3 100%);
+  --graphite-arm: linear-gradient(to right,#e8e9e7 0 99%,#cdd2d0 99%);
+  --graphite-key: linear-gradient(to bottom,#f8f9f7,#d7dada);
+  --graphite-key-pressed: linear-gradient(to bottom,#c4cbcd,#e2e5e4);
+  --background-primary: var(--graphite-paper);
+  --background-primary-alt: #f6f6f1;
+  --background-secondary: var(--graphite-rail);
+  --background-secondary-alt: var(--graphite-dark-rail);
+  --background-modifier-hover: #57627113;
+  --background-modifier-border: var(--graphite-edge-soft);
+  --background-modifier-border-hover: var(--graphite-edge);
+  --background-modifier-border-focus: var(--graphite-focus);
+  --background-modifier-form-field: var(--graphite-input);
+  --background-modifier-form-field-hover: #fff;
+  --text-normal: var(--graphite-ink);
+  --text-muted: var(--graphite-secondary);
+  --text-faint: var(--graphite-quiet);
+  --text-accent: var(--graphite-action);
+  --text-accent-hover: #172531;
+  --text-on-accent: #fff;
+  --text-selection: #d2dbdf;
+  --interactive-accent: #3b4b58;
+  --interactive-accent-hover: #293949;
+  --interactive-normal: var(--graphite-fill);
+  --interactive-hover: #e0e4e3;
+  --link-color: var(--graphite-action);
+  --link-color-hover: #172531;
+  --link-external-color: var(--graphite-action);
+  --link-external-color-hover: #172531;
+  --link-decoration-thickness: .08em;
+  --link-unresolved-color: #645b70;
+  --link-unresolved-opacity: 1;
+  --caret-color: var(--graphite-focus);
+  --h1-color: #202529;
+  --h2-color: #252a2e;
+  --h3-color: #444c52;
+  --h4-color: #444c52;
+  --h1-weight: 650;
+  --h2-weight: 625;
+  --h3-weight: 610;
+  --h4-weight: 605;
+  --file-line-width: 700px;
+  --icon-color: var(--graphite-secondary);
+  --icon-color-hover: var(--graphite-ink);
+  --icon-color-focused: var(--graphite-action);
+  --icon-opacity: .9;
+  --icon-opacity-hover: 1;
+  --nav-item-color: var(--graphite-secondary);
+  --nav-item-color-hover: var(--graphite-ink);
+  --nav-item-color-active: var(--graphite-ink);
+  --nav-item-padding: 4px 8px;
+  --nav-item-radius: 3px;
+  --nav-item-background-active: var(--graphite-active);
+  --nav-indentation-guide-color: #a2a5a644;
+  --tab-background-active: var(--graphite-paper);
+  --tab-text-color: var(--graphite-secondary);
+  --tab-text-color-active: var(--graphite-ink);
+  --tab-text-color-focused: var(--graphite-secondary);
+  --tab-text-color-focused-active: var(--graphite-ink);
+  --tab-outline-color: var(--graphite-edge);
+  --input-radius: 4px;
+  --search-input-radius: 5px;
+  --table-header-background: #efefec;
+  --table-border-color: #d5d7d4;
+  --table-header-border-color: #b9c0bf;
+  --blockquote-border-color: #78838a;
+  --blockquote-background-color: #efefec;
+}
+body.theme-light:not(.is-mobile) :is(.titlebar,.workspace .workspace-tab-header-container) {
+  background-color: var(--graphite-base);
+  background-image: var(--graphite-cap);
+  border-bottom-color: var(--graphite-edge);
+}
+body.theme-light:not(.is-mobile):not(.is-focused) :is(.titlebar,.workspace .workspace-tab-header-container) {
+  background-image: none;
+}
+body.theme-light:not(.is-mobile) .workspace-ribbon {
+  background-color: var(--graphite-dark-rail);
+  border-inline-end: 1px solid var(--graphite-edge);
+}
+body.theme-light:not(.is-mobile) .workspace-split.mod-sidedock {
+  background-color: var(--graphite-rail);
+}
+body.theme-light:not(.is-mobile) .mod-sidedock :is(.workspace-tabs,.workspace-tab-container,.workspace-leaf,.view-content) {
+  background-color: transparent;
+}
+body.theme-light:not(.is-mobile) .mod-left-split .workspace-tab-container {
+  background-color: var(--graphite-rail);
+  background-image: var(--graphite-arm);
+  border-inline-end: 1px solid var(--graphite-edge);
+}
+body.theme-light:not(.is-mobile) .mod-right-split .workspace-tab-container {
+  border-inline-start: 1px solid var(--graphite-edge);
+  background-color: #eeefed;
+}
+body.theme-light:not(.is-mobile) .workspace .mod-root .workspace-tab-header.is-active {
+  background-color: var(--graphite-paper);
+  border-radius: 4px 4px 0 0;
+  box-shadow: 0 -1px var(--graphite-edge);
+}
+body.theme-light:not(.is-mobile) .workspace .mod-root .workspace-tab-header.is-active .workspace-tab-header-inner-title {
+  font-weight: 650;
+}
+body.theme-light:not(.is-mobile) .mod-left-split .nav-file-title.is-active {
+  background-color: var(--graphite-active);
+  color: var(--graphite-ink);
+  box-shadow: inset 0 0 0 1px #8e989c77;
+  font-weight: 650;
+}
+body.theme-light:not(.is-mobile):not(.is-focused) .mod-left-split .nav-file-title.is-active {
+  background-color: #d8dbda;
+  box-shadow: none;
+}
+body.theme-light:not(.is-mobile) .mod-right-split .workspace-leaf-content[data-type="outline"] > .nav-header {
+  padding: 3px 8px 3px 6px;
+  background-color: transparent;
+}
+body.theme-light:not(.is-mobile) .mod-right-split .workspace-leaf-content[data-type="outline"] > .nav-header .nav-buttons-container {
+  justify-content: flex-end;
+  gap: 2px;
+}
+body.theme-light:not(.is-mobile) .mod-right-split .workspace-leaf-content[data-type="outline"] > .nav-header .nav-action-button {
+  min-inline-size: 26px;
+  min-block-size: 26px;
+  --icon-size: 15px;
+  border-radius: 4px;
+}
+body.theme-light:not(.is-mobile) .mod-right-split .workspace-leaf-content[data-type="outline"] > .nav-header .nav-action-button.is-active {
+  background-color: var(--graphite-active);
+  box-shadow: inset 0 0 0 1px #8e989c77;
+}
+body.theme-light .mod-right-split .outline .tree-item-self.is-active {
+  color: var(--graphite-ink);
+  background: transparent;
+  font-weight: 650;
+}
+body.theme-light .mod-right-split .outline .tree-item-self.is-active:hover {
+  background: var(--background-modifier-hover);
+}
+body.theme-light .mod-right-split .outline .tree-item-self.is-active .tree-item-inner {
+  padding-inline-start: 4px;
+  margin-inline-start: -6px;
+  border-inline-start: 2px solid var(--graphite-hinge);
+}
+body.theme-light .workspace-leaf-content[data-type="markdown"] :is(.markdown-preview-view,.markdown-source-view.mod-cm6,.cm-editor) {
+  background: var(--graphite-paper);
+}
+body.theme-light .workspace-leaf-content[data-type="markdown"] > .view-header {
+  background-color: var(--graphite-paper);
+  border-bottom-color: #e2e2dd;
+}
+body.theme-light .workspace-leaf-content[data-type="file-explorer"] .workspace-sidedock-vault-profile {
+  background-color: var(--graphite-rail);
+  border-top: 1px solid var(--graphite-edge-soft);
+}
+body.theme-light button.mod-cta:not(:disabled) {
+  color: var(--graphite-ink);
+  background-color: var(--graphite-base);
+  background-image: var(--graphite-key);
+  border: 1px solid #6e7a82;
+  border-radius: 4px;
+  box-shadow: inset 0 1px #fff, 0 1px #55616a25;
+  font-weight: 650;
+}
+body.theme-light button.mod-cta:not(:disabled):hover {
+  background-color: #eef1ef;
+  border-color: var(--graphite-focus);
+}
+body.theme-light button.mod-cta:not(:disabled):active { background-image: var(--graphite-key-pressed); }
+body.theme-light .workspace :is(.workspace-tab-header,.tree-item-self,.nav-action-button):focus-visible,
+body.theme-light button.mod-cta:focus-visible {
+  outline: 2px solid var(--graphite-focus);
+  outline-offset: -2px;
+}
+body.theme-light .workspace :is(.markdown-preview-view,.markdown-source-view.mod-cm6) :is(a,.cm-underline):focus-visible {
+  outline: 2px solid var(--graphite-focus);
+  outline-offset: 2px;
+}
+body.theme-light .markdown-rendered.folio-wide-tables .el-table { overflow-x:auto; overscroll-behavior-inline:contain; }
+body.theme-light .markdown-rendered.folio-wide-tables .el-table > table { min-inline-size:max-content; }
+@media (prefers-contrast: more),(forced-colors: active) {
+  body.theme-light {
+    --graphite-cap: none;
+    --graphite-arm: none;
+    --graphite-key: none;
+    --graphite-key-pressed: none;
+    --graphite-edge: #535e65;
+    --graphite-edge-soft: #6d787e;
+  }
+}
+@media (forced-colors: active) {
+  body.theme-light { --graphite-focus: Highlight; }
+  body.theme-light .mod-left-split .nav-file-title.is-active {
+    outline: 1px solid Highlight;
+    outline-offset: -1px;
+  }
+}

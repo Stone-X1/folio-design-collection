@@ -1,0 +1,66 @@
+/* Folio — Titanium Deck · a translation of the 2001 physical object, not Graphite software.
+   Light only. No photos, logos, metallic noise, pinstripes, swatches or HTML dependencies. */
+body.theme-light {
+ --ti-paper:#fbfbf7; --ti-ink:#20231f; --ti-sub:#444946; --ti-graph:#293234;
+ --ti-key:#343e41; --ti-keyedge:#172124; --ti-keylit:#eef2ed;
+ --ti-palm:#cecfca; --ti-seam:#848882; --ti-rim:#e4e4db; --ti-rule:#bbc0b7;
+ --ti-link:#235960; --ti-position:#315d62; --ti-focus:#076270;
+ --ti-deck:linear-gradient(102deg,#d6d7d1 0%,#cbccc7 34%,#cbcdca 76%,#d3d4ce);
+ --ti-case:linear-gradient(180deg,#e0e1d9,#d5d7d0 2px,#c3c5c0);
+ --ti-keyface:linear-gradient(180deg,#4b5457,#424c50 64%,#3a4346 94%,#303a3c);
+ --file-line-width:700px; --background-primary:var(--ti-paper);--background-primary-alt:#efefea;
+ --background-secondary:var(--ti-palm);--background-secondary-alt:#d8dad3;
+ --background-modifier-hover:#20282512;--background-modifier-border:#afb5ab;
+ --background-modifier-border-hover:#949d94;--background-modifier-border-focus:var(--ti-focus);
+ --background-modifier-form-field:#fcfcf8;--text-normal:var(--ti-ink);--text-muted:var(--ti-sub);--text-faint:#555c55;
+ --link-color:var(--ti-link);--link-external-color:var(--ti-link);--text-selection:#b7d4d0;--interactive-accent:#345f62;
+ --text-on-accent:#fff;--caret-color:var(--ti-focus);--icon-color:#39443f;--icon-color-hover:#101c19;
+ --h1-color:#181e1a;--h2-color:#262c28;--h3-color:#394139;--h1-weight:670;--h2-weight:630;
+ --table-header-background:#e7eae3;--table-border-color:#c4c9bf;--table-row-alt-background:#f2f4ed;
+ --blockquote-border-color:#718b85;--blockquote-background-color:#f0f2ea;--nav-indentation-guide-color:#87918850;
+ --tab-outline-color:transparent;--tab-radius-active:3px;--nav-item-radius:3px;
+ --nav-item-color:#333d37;--nav-item-color-hover:#14251d;--nav-item-padding:4px 8px;
+ --titlebar-text-color:#373d38;--titlebar-text-color-focused:#222a24;
+}
+body.theme-light:not(.is-mobile) :is(.titlebar,.workspace-tab-header-container,.workspace-ribbon.mod-left,.workspace-sidedock-vault-profile) {
+ background:var(--ti-case);border-color:var(--ti-seam);
+}
+body.theme-light:not(.is-mobile) .workspace .workspace-tab-header-container {border-bottom:1px solid #8e948c;box-shadow:inset 0 1px #f3f4eb; }
+body.theme-light:not(.is-mobile) .workspace-ribbon.mod-left {
+ background:linear-gradient(90deg,#ecece3 0 2px,#adb2ab 2px 3px,#c8cbc3 3px,#d8dad3 80%,#b0b6ae);
+ border-inline-end:1px solid #969e95;
+}
+body.theme-light:not(.is-mobile) .workspace .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-container {
+ background:var(--ti-deck); border-block-end:3px solid var(--ti-rim);
+}
+body.theme-light:not(.is-mobile) .workspace-split.mod-left-split .workspace-tab-container {border-inline-end:1px solid var(--ti-seam);}
+body.theme-light:not(.is-mobile) .workspace-split.mod-right-split .workspace-tab-container {border-inline-start:1px solid var(--ti-seam);}
+body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-container :is(.workspace-leaf,.workspace-leaf-content,.view-content,.nav-files-container,.nav-header) {background:transparent;}
+/* Group only real sidebar switches into the dense keyboard register. The quiet
+   metal panel under it is wide; never manufacture a grid of non-functional keys. */
+body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-header-container-inner {
+ align-self:center;align-items:center;gap:2px; height:auto; padding:2px; border:1px solid #838980;
+ border-radius:4px;background:#858d86;box-shadow:0 1px #eef0e6,inset 0 1px #6e756d;
+}
+body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-header-container-inner:empty {display:none;}
+body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-header {
+ --icon-color:var(--ti-keylit);--icon-color-hover:white;--icon-color-focused:white;--icon-opacity:1;
+ background:var(--ti-keyface);border-radius:3px;box-shadow:inset 0 1px #707a78,inset 0 -1px #202a2b;
+}
+body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-header .workspace-tab-header-inner-icon {color:var(--ti-keylit);opacity:1;}
+body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-header.is-active {background:#1f2a2e;box-shadow:inset 0 -2px #d3e2d8;}
+body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-header:hover {background:#505d5e;}
+body.theme-light:not(.is-mobile) .workspace-split.mod-root .workspace-tab-header.is-active{
+ background:var(--ti-paper);box-shadow:inset 0 2px #444f4c;border-radius:3px 3px 0 0;
+}
+body.theme-light:not(.is-mobile) .workspace-split.mod-root .workspace-tab-header:not(.is-active) .workspace-tab-header-inner-title {color:#414b44;}
+body.theme-light:not(.is-mobile) .workspace-split.mod-left-split .nav-file-title.is-active{color:var(--ti-keylit);background:var(--ti-key);border-radius:3px;box-shadow:inset 0 1px #697572,inset 0 -1px #1d2728;}
+body.theme-light:not(.is-mobile) .workspace-split.mod-left-split .nav-file-title.is-active :is(.nav-file-title-content,.iconize-icon){color:inherit;}
+body.theme-light:not(.is-mobile) .workspace-split.mod-right-split [data-type="outline"] .tree-item-self.is-active{background:transparent;color:#173436;font-weight:680;box-shadow:inset 2px 0 #54716c;border-radius:0;}
+body.theme-light .workspace-split.mod-root .workspace-leaf-content[data-type="markdown"] > .view-header{background:var(--ti-paper);border-bottom:1px solid #dedfd6;}
+body.theme-light :is(.markdown-reading-view,.markdown-preview-view,.markdown-source-view.mod-cm6,.markdown-source-view.mod-cm6 .cm-editor){background-color:var(--ti-paper);}
+body.theme-light .markdown-rendered.folio-wide-tables .el-table{overflow-x:auto;overscroll-behavior-inline:contain;}
+body.theme-light .markdown-rendered.folio-wide-tables .el-table>table{min-inline-size:max-content;}
+body.theme-light :is(.workspace-tab-header,.clickable-icon,button,select):focus-visible{outline:2px solid var(--ti-focus);outline-offset:-2px;}
+body.theme-light .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-header:focus-visible{outline:2px solid #eef6dc;outline-offset:-2px;}
+@media(forced-colors:active){body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-header .workspace-tab-header-inner-icon{color:ButtonText;}}

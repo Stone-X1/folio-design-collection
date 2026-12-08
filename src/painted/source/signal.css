@@ -1,0 +1,13 @@
+/* Signal Cut: hard optical interruption. Cool paper, then the short salt-white type bite, never a yellow page wash. */
+body {--inline-title-font:var(--font-interface);--inline-title-size:2.42em;--inline-title-weight:800;--h1-font:var(--font-interface);--h1-weight:760;--h2-weight:710;}
+.inline-title {letter-spacing:-.044em;line-height:1.1;max-inline-size:25ch;padding-block-end:.14em;}
+body .markdown-rendered h2 {margin-block-start:1.9em;letter-spacing:-.025em;}
+body .markdown-rendered blockquote {border:0;border-inline-start:.5rem solid #384b83;padding:.45em 1em;color:#28304b;}
+body .markdown-rendered .callout:not([data-callout="warning"]):not([data-callout="danger"]) .callout-title {background:#34374d;color:#f3efea;padding:.36em .7em;}
+body .markdown-rendered .callout {padding:0;}body .markdown-rendered .callout-content {padding:.15em .9em;}
+body .mod-left-split .nav-file-title.is-active {border-radius:0;box-shadow:inset 3px 0 #fae4a8;}
+body .el-table th {background:#cfcedb;}
+/* Varley's p35 on the board has white boxes; the publication prints them cyan. Give that translation one functional job: quoted information. */
+body .markdown-rendered h1 {letter-spacing:-.044em;line-height:1.12;border-block-end:5px solid #24233a;padding-block-end:.26em;}
+body .markdown-source-view .HyperMD-header-1 {box-shadow:inset 0 -3px #24233a;}
+body .markdown-rendered blockquote {background:#b9d7e7;border-color:#374971;}

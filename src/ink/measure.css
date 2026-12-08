@@ -1,0 +1,16 @@
+/* Gazette 0.2.1 • The measure belongs to this leaf, not to the Mac window.
+   A 1060px window with two open sidebars may leave only a 325px text measure.
+   Contain the allocated leaf content, not the editable line or scroll sizer.
+   Opt-in packaging: this patch is appended only to the Gazette candidate. */
+.workspace-leaf-content[data-type="markdown"] > .view-content {
+  container-type:inline-size;
+  container-name:gazette-leaf;
+}
+@container gazette-leaf (max-width:560px) {
+  :is(.markdown-reading-view,.markdown-source-view.is-live-preview) .inline-title {
+    font-size:clamp(2rem,8.2cqi,2.5rem);
+    line-height:1.055;
+    letter-spacing:-.035em;
+    text-wrap:balance;
+  }
+}

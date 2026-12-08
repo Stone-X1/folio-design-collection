@@ -1,0 +1,65 @@
+/* Graphite is a neutral control appearance. No brushed-metal texture:
+   a smoked lens belongs to the operating surface, not to every grey area. */
+body.theme-light{
+ --graphite-paper:#fffefa;--graphite-ink:#202328;--graphite-heading:#1c2127;
+ --graphite-rail:#e8e9e7;--graphite-dark-rail:#50565c;--graphite-hinge:#58626a;
+ --graphite-edge:#929c9e;--graphite-edge-soft:#c3c8c8;
+ --gr2-white:linear-gradient(180deg,#fff 0%,#f8f9f7 44%,#d9dedd 48%,#eaeeec 96%);
+ --gr2-smoke:linear-gradient(180deg,#c9d1d6 0%,#a3afb5 18%,#718088 45%,#485760 49%,#53636c 74%,#7b8990 100%);
+ --gr2-sleep:linear-gradient(180deg,#e9ebeb,#d6d9db 50%,#d0d4d5 52%,#e5e7e7);
+ --gr2-dry:linear-gradient(180deg,#fbfbf8,#e1e5e3);
+ --graphite-cap:linear-gradient(180deg,#fff 0%,#f4f6f4 12%,#e9eeea 24%,#d0d7d5 76%,#bec7c7 96%,#f0f2ef 100%);
+ --graphite-action:#304b59;--graphite-key:var(--gr2-white);
+ --graphite-focus:#374f60; --text-selection:#c0ced6;
+ --nav-file-tag-color:#58656b;--table-header-background:#ebeeeb;
+}
+body.theme-light:not(.is-mobile) .workspace-ribbon.mod-left{
+ --icon-color:#f3f6f4;--icon-color-hover:white;--icon-opacity:.96;
+ background:linear-gradient(90deg,#697178 0%,#515a60 14%,#465058 82%,#3d454c 100%);
+ border-inline-end:1px solid #3a454c;
+}
+body.theme-light:not(.is-mobile) .workspace .workspace-tab-header-container,body.theme-light:not(.is-mobile) .titlebar{
+ background:var(--graphite-cap);box-shadow:inset 0 1px #fff;border-block-end:1px solid #949e9e;
+}
+body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-container{
+ background:#e8eae8;box-shadow:inset 0 1px #fff9;
+}
+body.theme-light:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) :is(.nav-files-container,[data-type="outline"] .view-content){background:transparent;}
+body.theme-light:not(.is-mobile) .mod-left-split .nav-file-title.is-active{
+ color:#fff;background:#495860;box-shadow:inset 3px 0 #b5c0c3;font-weight:650;border-radius:3px;
+}
+body.theme-light:not(.is-mobile):not(.is-focused) .mod-left-split .nav-file-title.is-active{background:#cfd6d7;color:#273137;box-shadow:inset 3px 0 #929b9d;}
+body.theme-light .mod-right-split [data-type="outline"] .tree-item-self.is-active {background:transparent;color:#1f2a32;box-shadow:none;font-weight:700;}
+body.theme-light .mod-right-split [data-type="outline"] .tree-item-self.is-active .tree-item-inner{border:0;margin:0;padding:0;text-decoration:underline;text-decoration-color:#88969c;text-underline-offset:.25em;}
+body.theme-light :is(.search-input-container input,.setting-item-control input[type="text"]){background:#fdfdfb;box-shadow:inset 0 1px 3px #56636940;border:1px solid #9da6a6;border-radius:5px;}
+body.theme-light :is(.search-input-container input,.setting-item-control input[type="text"]):focus{outline:2px solid #485f6c;outline-offset:1px;}
+body.theme-light :is(.modal,.prompt,.menu){border-color:var(--graphite-edge);border-radius:5px;}
+body.theme-light .modal.mod-settings .vertical-tab-header{background:linear-gradient(90deg,#e8eae7 96%,#d2d8d6);border-inline-end:1px solid #a9b0ae;}
+body.theme-light :is(.vertical-tab-nav-item.is-active,.menu-item.selected:not(.is-disabled),.suggestion-item.is-selected){color:white;background-color:#4b5961;border-radius:2px;}
+body.theme-light :is(.vertical-tab-nav-item.is-active,.menu-item.selected) :is(.menu-item-title,.menu-item-icon,.menu-item-shortcut){color:inherit;}
+body.theme-light :is(button.mod-cta:not(:disabled),.checkbox-container.is-enabled){color:white;background:var(--gr2-smoke);border:1px solid #667278;border-radius:6px;box-shadow:inset 0 1px #d0d8da,0 1px 1px #37464e40;}
+body.theme-light button.mod-cta:not(:disabled):active{color:#fff;background:linear-gradient(180deg,#46545c,#65747b);border-color:#3c494f;}
+body.theme-light button.mod-cta:focus-visible{outline:2px solid #3d525e;outline-offset:2px;}
+body.theme-light .checkbox-container.is-enabled{border-radius:999px;}
+body.theme-light .checkbox-container.is-enabled::after{background:#f3f5f3;}
+@media(forced-colors:active),(prefers-contrast:more){body.theme-light{--gr2-smoke:none;--gr2-white:none;--graphite-cap:none;}body.theme-light:not(.is-mobile) .workspace-ribbon.mod-left{background:Canvas;--icon-color:CanvasText;}}
+
+/* 0.2.2 — Verified desktop 1.15.1 uses mod-primary, not mod-left. The actual action face and SVG determine ink on the narrow
+   equipment rail. The separate pale workspace toggle is NOT part of this rule. */
+body.theme-light:not(.is-mobile) .workspace-ribbon:is(.mod-primary,.mod-left) :is(.side-dock-ribbon-action,.side-dock-actions .clickable-icon) {
+ color:#edf3f1;--icon-color:#edf3f1;--icon-color-hover:white;--icon-color-focused:white;--icon-color-active:white;
+ opacity:1;--icon-opacity:1;--icon-opacity-hover:1;--icon-opacity-active:1;
+}
+body.theme-light:not(.is-mobile) .workspace-ribbon:is(.mod-primary,.mod-left) :is(.side-dock-ribbon-action,.side-dock-actions .clickable-icon) svg{
+ color:inherit;opacity:1;
+}
+body.theme-light:not(.is-mobile) .workspace-ribbon:is(.mod-primary,.mod-left) :is(.side-dock-ribbon-action,.side-dock-actions .clickable-icon):is(:hover,:focus-visible,.is-active){
+ color:white;background-color:#3c454b;
+}
+body.theme-light:not(.is-mobile) .workspace-ribbon:is(.mod-primary,.mod-left) :is(.side-dock-ribbon-action,.side-dock-actions .clickable-icon):focus-visible{
+ outline:2px solid #e1f0ed;outline-offset:-2px;
+}
+body.theme-light:not(.is-mobile) .workspace-ribbon:is(.mod-primary,.mod-left) :is(.side-dock-ribbon-action,.side-dock-actions .clickable-icon)[aria-disabled="true"]{color:#c8d1d1;}
+@media (forced-colors:active),(prefers-contrast:more){
+ body.theme-light:not(.is-mobile) .workspace-ribbon:is(.mod-primary,.mod-left) :is(.side-dock-ribbon-action,.side-dock-actions .clickable-icon){color:ButtonText;background:ButtonFace;}
+}

@@ -1,0 +1,12 @@
+/* Afterimage: one bright caption against the black-violet ambient page. The alternate rhythm comes from captions, not painted margins. */
+body {--inline-title-font:var(--font-interface);--inline-title-weight:780;--inline-title-size:2.35em;--h2-size:1.38em;--h3-font:Georgia,"Songti SC",serif;}
+.inline-title {color:var(--p-headline);max-width:24ch;line-height:1.12;letter-spacing:-.04em;margin-block-end:1.1em;}
+body .markdown-rendered h2 {border-block-start:1px solid #64667f;padding-block-start:.43em;margin-block-start:1.9em;}
+body .markdown-rendered blockquote {background:#d9d5c6;color:#25242d;border:0;padding:.55em .95em;}
+body .markdown-rendered blockquote a {color:#364e86;}
+body .markdown-rendered .callout {box-shadow:inset 0 0 0 1px #555572;}
+body .markdown-rendered .callout-title {font-family:var(--font-interface);}
+body .el-table th {background:#394262;color:#e9edf5;}
+/* A dark grey-violet field interrupted by a single light strip, as the wide middle panel outruns the narrow panels above and below it. */
+body .markdown-rendered h1 {letter-spacing:-.04em;line-height:1.14;max-inline-size:27ch;color:#f1e7c4;}
+body .markdown-source-view .HyperMD-header-1 .cm-header-1 {color:#f1e7c4;}

@@ -1,0 +1,23 @@
+/* Broadcast: a bit of yellow paper between banks of grey type. Small islands of black, not a black frame around every section. */
+body {--inline-title-font:Georgia,"Songti SC",serif;--inline-title-size:2.1em;--inline-title-weight:720;--h1-font:Georgia,"Songti SC",serif;--h2-font:var(--font-interface);--h2-size:1.34em;}
+.inline-title {font-variant-numeric:oldstyle-nums;padding-block-start:.16em;line-height:1.14;letter-spacing:-.027em;}
+body .markdown-rendered h2 {display:table;border-block-end:2px solid #716777;padding-block-end:.16em;}
+body .markdown-rendered blockquote {border:0;max-width:49ch;margin-inline:auto;background:#e0d8bb;color:#3c3444;padding:.82em 1.07em;}
+body .markdown-rendered .callout {border:1px solid #b1a5ab;}
+body .markdown-rendered .callout-title {font-family:var(--font-interface);font-weight:720;}
+/* 1.15.1 zebra overrides even TH backgrounds. Scope every ink token to THEAD,
+   not the table: alternating body columns retain their native behavior. */
+body :is(.markdown-rendered,.cm-html-embed) thead {
+ --table-header-color:#f6edd5;--table-header-background:#302d3b;
+ --table-column-alt-background:#302d3b;--table-header-background-hover:#3e3948;
+}
+body :is(.markdown-rendered,.cm-html-embed) thead > tr > th:nth-child(n) {
+ color:var(--table-header-color);background-color:var(--table-header-background);
+}
+body :is(.markdown-rendered,.cm-html-embed) thead > tr > th:nth-child(n):hover {
+ background-color:var(--table-header-background-hover);
+}
+body :is(.markdown-rendered,.cm-html-embed) thead > tr > th a {color:inherit;}
+
+body .markdown-rendered h1 {line-height:1.15;letter-spacing:-.03em;border-block-start:.32em solid #272330;padding-block-start:.35em;}
+body .markdown-source-view .HyperMD-header-1 {box-shadow:inset 0 2px #272330;}

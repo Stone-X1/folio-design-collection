@@ -1,0 +1,26 @@
+{
+"Bondi Blue": {
+"brief":"The dark sea-green edge is heavy. Broad, diffuse cyan appears high on the left, but never washes into the front panel. The return wall is the thickest of the six.",
+"light":["#fbfcf8","#e7eae4","#becbc5","#003e41","#007e82","#028d88","#075256","#aceee2cc","#064b50","#edfff8"],
+"dark":["#202829","#2a3333","#455251","#90e4d3"],"geometry":["104% 164%","17% -88%","79%","108deg","36%","9px","13px","10px 10px 18px 18px","8px"]},
+"Blueberry": {
+"brief":"A cobalt lower edge, sharper Arctic reflection and shorter, almost white front seam. The top rail reads narrower than Bondi.",
+"light":["#fcfdff","#e8edf1","#c0d1df","#123d74","#246ab7","#3d93d8","#103e78","#c9f4ffdd","#174679","#ffffff"],
+"dark":["#20262c","#29323c","#425466","#add8ff"],"geometry":["76% 129%","33% -66%","67%","99deg","48%","6px","9px","8px 8px 13px 13px","6px"]},
+"Strawberry": {
+"brief":"A small rosy glass reflection over a dense, lacquer-like raspberry return; cream-grey ABS face defuses the red. Shortest corner on the join to the paper.",
+"light":["#fffcf9","#eeebe4","#d5c7bd","#733047","#ad345e","#d64672","#763146","#ffe1dcc9","#792d4b","#fff6f4"],
+"dark":["#272327","#352c31","#54404a","#f8bacf"],"geometry":["75% 135%","69% -64%","72%","121deg","41%","7px","12px","7px 7px 15px 15px","5px"]},
+"Grape": {
+"brief":"A low, cool reflection almost disappears into the purple upper shoulder. A deep-violet shadow gives an opaque front and a broad transparent lower foot.",
+"light":["#fdfcfc","#e9e7ea","#c8c0d1","#432e6b","#694494","#936bb3","#493266","#e8d8ffc1","#563979","#faf4ff"],
+"dark":["#25242a","#302e36","#4b4358","#d7b8f2"],"geometry":["119% 192%","70% -141%","82%","104deg","33%","8px","15px","10px 10px 18px 18px","7px"]},
+"Tangerine": {
+"brief":"Compact honey highlight at the far shoulder, orange at the surface and brown in the edge thickness. A warm but nearly white front, not sheets of orange.",
+"light":["#fffdf7","#efeee5","#d9cdbb","#95400e","#dc6c0a","#f29227","#a95513","#fff2b9cd","#793709","#231506"],
+"dark":["#282522","#37322a","#514b3c","#ffcc8a"],"geometry":["63% 188%","22% -112%","79%","112deg","46%","7px","10px","9px 9px 13px 13px","6px"]},
+"Lime": {
+"brief":"More transmission than reflection. Light passes through a broad yellow-green shoulder, with olive confined to the edge. Thin return and short foot keep it light.",
+"light":["#fcfdf8","#ebeee4","#cbd4b7","#53631c","#8fa72c","#b8ce4d","#75852b","#feffbfb8","#405816","#1d2807"],
+"dark":["#252820","#32362b","#46503a","#c8e68a"],"geometry":["137% 112%","45% -77%","82%","96deg","54%","5px","8px","10px 10px 11px 11px","8px"]}
+}

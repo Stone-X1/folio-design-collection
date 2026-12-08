@@ -1,0 +1,12 @@
+/* Rain Ledger: a luminous page seen between two rainy streets. Captions breathe; the blue is largely occupied by the external space. */
+body {--inline-title-font:Georgia,"Songti SC",serif;--inline-title-size:2.18em;--inline-title-weight:650;--h2-font:var(--font-text-theme);--h2-size:1.53em;}
+.inline-title {line-height:1.22;letter-spacing:-.027em;padding-block: .38em .3em;}
+body .markdown-rendered h2 {margin-block-start:1.95em;letter-spacing:-.01em;}
+body .markdown-rendered blockquote {border:0;background:#eee1c4;color:#423d34;padding:.64em 1em;margin-inline:0 8%;}
+body .el-table th {background:#dee6df;color:#273d40;}
+body .mod-left-split .nav-file-title.is-active {border-radius:2px;}
+body .markdown-rendered .callout {background:#e2e3d7;}
+body .markdown-rendered h1 {border-block-end:1px solid #95a8a7;padding-block-end:.49em;line-height:1.19;letter-spacing:-.026em;}
+body .markdown-source-view .HyperMD-header-1{box-shadow:inset 0 -1px #95a8a7;}
+/* Preserve a pause around an isolated image; the 1987 page's unprinted middle strip is essential, not empty UI to fill. */
+body .markdown-rendered :is(p,figure):has(> .image-embed:only-child) {margin-block:1.6em;}

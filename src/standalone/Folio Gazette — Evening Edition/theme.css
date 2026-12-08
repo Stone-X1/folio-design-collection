@@ -1,0 +1,404 @@
+/* Folio Collection / III Ink & Paper / The Gazette 0.1.0 */
+/* Independent CSS. No fonts, scans, scripts or external assets are shipped. */
+.theme-light {
+  /* Paper, plate, and furniture do distinct jobs. The link is the only ink colour. */
+  --fg-paper: #f5f4f1;
+  --fg-desk: #e9e8e4;
+  --fg-drawer: #efeeea;
+  --fg-note: #ebe9e4;
+  --fg-type: #29262a;
+  --fg-display: #201e21;
+  --fg-meta: #575258;
+  --fg-quiet: #696369;
+  --fg-rule: #c6c1bf;
+  --fg-key: #82797b;
+  --fg-link: #793d49;
+  --fg-link-over: #5c2835;
+  --fg-on-link: #fff7f6;
+  --fg-nav-active: #dfdbd6;
+  --fg-hover: #eae5e1;
+  --fg-selected: #e9d4d7;
+  --fg-mark: #f0e0b3;
+  --fg-good: #375f50;
+  --fg-warn: #785322;
+  --fg-danger: #873d43;
+}
+.theme-dark {
+  --fg-paper: #252327;
+  --fg-desk: #1c1b1e;
+  --fg-drawer: #211f23;
+  --fg-note: #302d31;
+  --fg-type: #e5e0de;
+  --fg-display: #f3eeec;
+  --fg-meta: #b9afb2;
+  --fg-quiet: #a1979c;
+  --fg-rule: #4c474d;
+  --fg-key: #827780;
+  --fg-link: #e9a9b7;
+  --fg-link-over: #ffc5cf;
+  --fg-on-link: #2f1c23;
+  --fg-nav-active: #353137;
+  --fg-hover: #302b31;
+  --fg-selected: #5a404c;
+  --fg-mark: #56472b;
+  --fg-good: #9fc2ae;
+  --fg-warn: #e5bf84;
+  --fg-danger: #eba4a7;
+}
+body {
+  --fg-prose: 'Iowan Old Style', 'New York', Georgia, 'Songti SC', 'Noto Serif CJK SC', serif;
+  --fg-head: 'Iowan Old Style', Georgia, 'Songti SC', 'Noto Serif CJK SC', serif;
+  --fg-ui: -apple-system, BlinkMacSystemFont, system-ui, 'PingFang SC', 'Noto Sans CJK SC', sans-serif;
+  --font-text-theme: var(--fg-prose);
+  --font-interface-theme: var(--fg-ui);
+  --background-primary: var(--fg-paper);
+  --background-primary-alt: var(--fg-note);
+  --background-secondary: var(--fg-drawer);
+  --background-secondary-alt: var(--fg-desk);
+  --background-modifier-border: var(--fg-rule);
+  --background-modifier-border-hover: var(--fg-key);
+  --background-modifier-border-focus: var(--fg-link);
+  --background-modifier-hover: var(--fg-hover);
+  --background-modifier-active-hover: var(--fg-nav-active);
+  --divider-color: var(--fg-rule);
+  --divider-color-hover: var(--fg-link);
+  --text-normal: var(--fg-type);
+  --text-muted: var(--fg-meta);
+  --text-faint: var(--fg-quiet);
+  --text-accent: var(--fg-link);
+  --text-accent-hover: var(--fg-link-over);
+  --text-on-accent: var(--fg-on-link);
+  --interactive-accent: var(--fg-link);
+  --interactive-accent-hover: var(--fg-link-over);
+  --text-selection: var(--fg-selected);
+  --text-highlight-bg: var(--fg-mark);
+  --link-color: var(--fg-link);
+  --link-color-hover: var(--fg-link-over);
+  --link-external-color: var(--fg-link);
+  --link-external-color-hover: var(--fg-link-over);
+  --link-decoration: underline;
+  --link-decoration-hover: underline;
+  --link-external-decoration: underline;
+  --link-external-decoration-hover: underline;
+
+  --file-line-width: 700px;
+  --file-margins-x: clamp(18px, 4.3vw, 48px);
+  --file-margins-y: clamp(20px, 4.8vh, 46px);
+  --file-header-font: var(--fg-ui);
+  --file-header-font-size: 12px;
+  --file-header-border: 0;
+  --line-height-normal: 1.72;
+  --line-height-tight: 1.30;
+  --p-spacing: 1.05rem;
+  --heading-spacing: 1.65em;
+  --inline-title-font: var(--fg-head);
+  --inline-title-color: var(--fg-display);
+  --inline-title-size: clamp(1.86em, 3.8vw, 2.75em);
+  --inline-title-weight: 700;
+  --inline-title-line-height: 1.17;
+  --inline-title-margin-bottom: .48em;
+  --h1-font: var(--fg-head);
+  --h2-font: var(--fg-head);
+  --h3-font: var(--fg-ui);
+  --h4-font: var(--fg-ui);
+  --h5-font: var(--fg-ui);
+  --h6-font: var(--fg-ui);
+  --h1-size: 2em;
+  --h2-size: 1.52em;
+  --h3-size: 1.10em;
+  --h4-size: 1em;
+  --h5-size: .95em;
+  --h6-size: .91em;
+  --h1-weight: 700;
+  --h2-weight: 600;
+  --h3-weight: 650;
+  --h4-weight: 600;
+  --h5-weight: 600;
+  --h6-weight: 600;
+  --h1-line-height: 1.20;
+  --h2-line-height: 1.30;
+  --h3-line-height: 1.37;
+  --h1-color: var(--fg-display);
+  --h2-color: var(--fg-display);
+  --h3-color: var(--fg-display);
+  --h4-color: var(--fg-meta);
+  --h5-color: var(--fg-meta);
+  --h6-color: var(--fg-meta);
+  --code-background: var(--fg-note);
+  --blockquote-border-color: var(--fg-key);
+  --blockquote-border-thickness: 1px;
+
+  --tab-container-background: var(--fg-desk);
+  --tab-background-active: var(--fg-paper);
+  --tab-text-color: var(--fg-quiet);
+  --tab-text-color-active: var(--fg-type);
+  --tab-text-color-focused-active-current: var(--fg-display);
+  --tab-divider-color: var(--fg-rule);
+  --tab-outline-color: var(--fg-rule);
+  --tab-radius-active: 5px 5px 0 0;
+  --nav-item-color: var(--fg-meta);
+  --nav-item-color-active: var(--fg-display);
+  --nav-item-color-selected: var(--fg-display);
+  --nav-item-color-hover: var(--fg-type);
+  --nav-item-background-active: var(--fg-nav-active);
+  --nav-item-background-selected: var(--fg-selected);
+  --nav-item-background-hover: var(--fg-hover);
+  --nav-item-radius: 2px;
+  --nav-item-children-margin-start: 0px;
+  --nav-item-children-padding-start: 8px;
+  --nav-indentation-guide-color: transparent;
+  --nav-item-padding: 4px 6px;
+  --nav-item-size: 13px;
+  --scrollbar-thumb-bg: color-mix(in srgb, var(--fg-key) 54%, transparent);
+  --scrollbar-active-thumb-bg: var(--fg-key);
+
+  --metadata-background: transparent;
+  --metadata-border-width: 0;
+  --metadata-label-text-color: var(--fg-meta);
+  --metadata-label-font-size: .74rem;
+  --metadata-input-font-size: .82rem;
+
+  --table-column-min-width: 64px;
+  --table-text-size: 0.91em;
+  --table-line-height: 1.48;
+  --table-header-size: 0.93em;
+  --table-header-color: var(--fg-display);
+  --table-header-weight: 650;
+  --table-header-background: transparent;
+  --table-header-border-color: var(--fg-key);
+  --table-border-color: var(--fg-rule);
+  --table-selection: var(--fg-selected);
+  --table-selection-border-color: var(--fg-link);
+  --table-drag-handle-background-active: var(--fg-link);
+  --table-drag-handle-color-active: var(--fg-on-link);
+}
+.metadata-container {
+  font-family: var(--fg-ui);
+  box-shadow: none;
+}
+:is(.markdown-reading-view .markdown-preview-view, .markdown-source-view.is-live-preview) .metadata-container:not(.is-collapsed) {
+  border-block-end: 1px solid var(--fg-rule);
+}
+:where(.markdown-preview-view, .markdown-source-view) .inline-title,
+.markdown-rendered :where(h1,h2) { text-wrap: pretty; }
+.markdown-rendered p { text-wrap: pretty; }
+.markdown-rendered .el-blockquote blockquote {
+  color: var(--fg-meta);
+  padding-inline-start: .92em;
+}
+.markdown-rendered a.internal-link,
+.markdown-rendered a.external-link {
+  text-decoration-thickness: .065em;
+  text-underline-offset: .2em;
+}
+:where(.view-content, .workspace-tab-header-container, .nav-files-container) :is(a, button, [tabindex]):focus-visible {
+  outline: 2px solid var(--fg-link);
+  outline-offset: 2px;
+}
+.workspace .mod-root .workspace-tab-header.is-active {
+  background-color: var(--fg-paper);
+  box-shadow: none;
+}
+.workspace .mod-root .workspace-tab-header.is-active .workspace-tab-header-inner-title {
+  color: var(--fg-type);
+  font-weight: 650;
+}
+.workspace .mod-root .workspace-tab-header:not(.is-active) .workspace-tab-header-inner-title {
+  color: var(--fg-quiet);
+}
+[data-type="file-explorer"] .nav-file-title.is-active {
+  background: var(--fg-nav-active);
+  color: var(--fg-display);
+}
+[data-type="file-explorer"] .nav-file-title:not(.is-active, .is-selected):hover {
+  background: var(--fg-hover);
+  color: var(--fg-type);
+}
+[data-type="file-explorer"] .nav-file-title.is-active .nav-file-title-content {
+  font-weight: 650;
+}
+/* A location within a note is not a selected file. No hover-only leading line. */
+[data-type="outline"] {
+  --nav-item-background-active: transparent;
+  --nav-item-color-active: var(--fg-link);
+  --nav-indentation-guide-color: transparent;
+}
+[data-type="outline"] :is(.tree-item-self.is-active, .tree-item-self.mod-active) {
+  color: var(--fg-link);
+  background: transparent;
+  font-weight: 650;
+}
+[data-type="outline"] .tree-item-self:hover { background: var(--fg-hover); }
+.workspace-drop-overlay:before {
+  background: var(--fg-link);
+  opacity: .26;
+}
+.markdown-rendered .callout {
+  --callout-color: 104, 99, 105;
+  --callout-border-width: 0px;
+  --callout-radius: 2px;
+  --callout-padding: 11px 14px 12px;
+  --callout-title-weight: 650;
+  background: var(--fg-note);
+}
+.markdown-rendered .callout-title { color: var(--fg-type); }
+.markdown-rendered .callout-icon { color: var(--fg-meta); }
+.markdown-rendered .callout[data-callout="warning"] :is(.callout-icon, .callout-title-inner) { color: var(--fg-warn); }
+.markdown-rendered .callout[data-callout="danger"] :is(.callout-icon, .callout-title-inner) { color: var(--fg-danger); }
+.markdown-rendered .callout[data-callout="success"] :is(.callout-icon, .callout-title-inner) { color: var(--fg-good); }
+
+/* Reading tables: ordinary tables sit on the line, a catalogue is independently scrollable. */
+.markdown-reading-view .markdown-preview-sizer > .el-table {
+  max-inline-size: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+}
+.markdown-reading-view .markdown-preview-sizer > .el-table > table {
+  border: 0;
+  border-block: 1px solid var(--fg-key);
+  min-inline-size: min(100%, 15rem);
+  inline-size: auto;
+  max-inline-size: 100%;
+  margin: .95em auto 1.15em;
+  border-collapse: collapse;
+  font-family: var(--fg-ui);
+}
+.markdown-reading-view .markdown-preview-sizer > .el-table > table :is(th, td) {
+  background: transparent;
+  border: 0;
+  padding: .48em .72em;
+  vertical-align: top;
+  font-variant-numeric: tabular-nums;
+}
+.markdown-reading-view .markdown-preview-sizer > .el-table > table :is(th, td):not([align], [style*="text-align"]) {
+  text-align: start;
+}
+.markdown-reading-view .markdown-preview-sizer > .el-table > table th {
+  border-block-end: 1px solid var(--fg-key);
+}
+.markdown-reading-view .markdown-preview-sizer > .el-table > table tr + tr > td {
+  border-block-start: 1px solid var(--fg-rule);
+}
+.markdown-reading-view .markdown-preview-sizer > .el-table > table tbody tr:hover > td {
+  background-color: var(--fg-hover);
+}
+.markdown-reading-view .markdown-preview-sizer > .el-table:has(> table > thead th:nth-child(6)) > table,
+.markdown-reading-view .pale-wide-table .markdown-preview-sizer > .el-table > table {
+  min-inline-size: 52rem;
+  max-inline-size: none;
+  inline-size: 100%;
+  margin-inline: 0;
+}
+.markdown-source-view.mod-cm6 .cm-table-widget {
+  --table-border-color: var(--fg-rule);
+  max-inline-size: calc(100% + 2 * var(--table-drag-handle-size));
+  overscroll-behavior-inline: contain;
+}
+/* In the editor the table keeps its left edge for native resize and reorder handles. */
+.markdown-source-view.mod-cm6.is-live-preview .cm-table-widget :is(table, .table-cell-wrapper .cm-scroller) {
+  font-family: var(--fg-ui);
+  font-variant-numeric: tabular-nums;
+}
+.markdown-source-view.mod-cm6.is-live-preview .cm-table-widget table {
+  border-block: 1px solid var(--fg-key);
+}
+.markdown-source-view.mod-cm6.is-live-preview .cm-table-widget thead th {
+  border-block-end: 1px solid var(--fg-key);
+}
+.markdown-source-view.mod-cm6 .cm-table-widget:has(table > thead th:nth-child(6)) .table-wrapper > table,
+.markdown-source-view.mod-cm6.pale-wide-table .cm-table-widget .table-wrapper > table {
+  min-inline-size: 52rem;
+}
+/* Optional compact reading list for short dispatches only. No JS, no Markdown changes by theme. */
+.markdown-reading-view .pale-gazette-briefs .markdown-preview-sizer > .el-ul > ul {
+  columns: 2 18rem;
+  column-gap: 2.25rem;
+  column-rule: 1px solid var(--fg-rule);
+  margin-inline: 0;
+}
+.markdown-reading-view .pale-gazette-briefs .markdown-preview-sizer > .el-ul > ul > li {
+  break-inside: avoid;
+}
+@media (forced-colors: active) {
+  :where(.view-content, .workspace-tab-header-container, .nav-files-container) :is(a,button,[tabindex]):focus-visible {
+    outline-color: Highlight;
+  }
+}
+@media print {
+  .markdown-reading-view .markdown-preview-sizer > .el-table { overflow: visible; }
+  .markdown-reading-view .markdown-preview-sizer > .el-table > table { min-inline-size: 0; }
+}
+
+/* EVENING EDITION / r2. The printed article, not a faux front-page header.
+   Headline, standfirst, column and compositor's furniture share an ink plate.
+   Reading selections remain native; never inject editorial text into a note. */
+.theme-light {
+  --fg-paper:#faf9f3; --fg-note:#eeede4; --fg-drawer:#eeeee9; --fg-desk:#e4e5de;
+  --fg-type:#222420; --fg-display:#141915; --fg-meta:#4a5149; --fg-quiet:#626960;
+  --fg-key:#767c72; --fg-rule:#c3c6b9; --fg-link:#813e37; --fg-link-over:#5e2425;
+  --fg-selected:#ead8b7; --fg-nav-active:#d5d9ce; --fg-hover:#e2e4da;
+  --fg-mast:#242b25; --fg-mast-ink:#f8f7ed; --fg-mast-low:#c1c6bb;
+}
+.theme-dark {
+  --fg-paper:#22241f; --fg-note:#2b2f28; --fg-drawer:#242922; --fg-desk:#181d18;
+  --fg-type:#e6e4d9; --fg-display:#f1f1df; --fg-meta:#c0c3b5; --fg-quiet:#a8af9e;
+  --fg-rule:#4a5045; --fg-key:#858e7d; --fg-link:#edaba0; --fg-nav-active:#3b4337;
+  --fg-selected:#565241; --fg-hover:#333a30; --fg-mast:#151a15; --fg-mast-ink:#ecefdd; --fg-mast-low:#bcc4b2;
+}
+body {
+  --fg-head:'Georgia','Times New Roman','Songti SC',serif;
+  --inline-title-size:clamp(2.45rem,4.4vw,4.1rem);
+  --inline-title-weight:700; --inline-title-line-height:1.04; --inline-title-margin-bottom:.32em;
+  --h1-size:2.17em; --h2-size:1.55em;
+  --nav-item-radius:0; --tab-radius-active:0;
+}
+.workspace-split.mod-root .workspace-tab-header-container {
+  background:var(--fg-mast); --icon-color:var(--fg-mast-low); --icon-color-hover:var(--fg-mast-ink);
+}
+.workspace-split.mod-root .workspace-tab-header:not(.is-active) .workspace-tab-header-inner-title {color:var(--fg-mast-low);}
+body .workspace .mod-root .workspace-tab-header.is-active,
+body .workspace .mod-root .workspace-tab-header.is-active .workspace-tab-header-inner {background:var(--fg-mast);}
+body .workspace .mod-root .workspace-tab-header.is-active .workspace-tab-header-inner-title {color:var(--fg-mast-ink);}
+.workspace-split.mod-root .workspace-tab-header.is-active {box-shadow:inset 0 -2px var(--fg-mast-ink);}
+.workspace .mod-root .workspace-tab-header:focus-visible {outline:2px solid var(--fg-mast-ink);outline-offset:-3px;}
+.workspace .mod-root .workspace-tab-header-container .clickable-icon {color:var(--fg-mast-low);}
+.workspace .mod-root .workspace-tab-header-container .clickable-icon:hover {color:var(--fg-mast-ink);background:#ffffff1c;}
+.workspace-split:is(.mod-left-split,.mod-right-split) .view-content {background:var(--fg-drawer);}
+:is(.markdown-reading-view,.markdown-source-view.is-live-preview) .inline-title {
+  color:var(--fg-display); border-block-start:3px solid var(--fg-display);
+  border-block-end:1px solid var(--fg-key); padding:.22em 0 .28em;
+  letter-spacing:-.04em; font-kerning:normal; text-wrap:balance;
+}
+.markdown-rendered .el-h2 h2 {
+  border-block-start:1px solid var(--fg-key); padding-block-start:.26em; letter-spacing:-.014em;
+}
+.markdown-source-view.is-live-preview .cm-line.HyperMD-header-2 {border-block-start:1px solid var(--fg-key);}
+.markdown-rendered .el-h3 h3 {font-family:var(--fg-ui); font-size:.97em; letter-spacing:.014em;}
+/* A standfirst is editorial, never the default on math or unknown notes. */
+.markdown-preview-view.gazette-report .el-p:not(.el-p ~ .el-p) p {
+  font:600 1.13em/1.46 var(--fg-head); max-inline-size:57ch; margin-block:.62em 1.1em;
+}
+.markdown-rendered figcaption,.markdown-rendered .folio-plate-caption {
+  font:500 .81em/1.43 var(--fg-ui); color:var(--fg-meta); text-align:start;
+  border-block-end:1px solid var(--fg-rule); padding-block:.45em .65em;
+}
+.markdown-reading-view .markdown-preview-sizer > .el-table > table {
+  border-block-start:2px solid var(--fg-display); margin-inline:auto;
+}
+.markdown-reading-view .markdown-preview-sizer > .el-table > table th {color:var(--fg-display); font-weight:750;}
+.markdown-reading-view .markdown-preview-sizer > .el-table > table td:first-child {font-weight:570;}
+.markdown-rendered .el-blockquote blockquote {border-inline-start:0;border-block:1px solid var(--fg-key);padding:.55em 0;font:italic 1.1em/1.55 var(--fg-prose);color:var(--fg-display);}
+@media(max-width:700px){body{--inline-title-size:2.24rem;} .markdown-rendered .el-h2 h2{padding-block-start:.18em;}}
+.markdown-rendered [data-callout="plate"] {
+ border:0; background:transparent; padding:0; margin:1.12rem 0 1.5rem; box-shadow:none;
+}
+.markdown-rendered [data-callout="plate"] .callout-icon{display:none;}
+.markdown-rendered [data-callout="plate"] .callout-content{padding:0;}
+.markdown-rendered [data-callout="plate"] .callout-content p{margin:0;}
+.markdown-rendered [data-callout="plate"] .callout-content p+p{
+ padding:.46rem 0 .58rem; border-block-end:1px solid var(--fg-rule);
+ font:500 .81em/1.46 var(--fg-ui);color:var(--fg-meta);
+}
+.markdown-rendered [data-callout="plate"] .callout-content img {display:block;max-inline-size:100%;height:auto;border-radius:0;}
+/* Preserve an editor-authored caption/title; remove the ornamental callout icon only. */
+.markdown-rendered [data-callout="plate"] .callout-title {display:flex; color:var(--fg-meta); padding:.18rem 0 .4rem; font:650 .78em/1.3 var(--fg-ui);}

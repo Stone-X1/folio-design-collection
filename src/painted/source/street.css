@@ -1,0 +1,11 @@
+/* Street Level: broad sideways exchanges of salmon and cool daylight, on a plain walkable text surface. */
+body {--inline-title-font:var(--font-interface);--inline-title-weight:740;--inline-title-size:2.4em;--h2-font:var(--font-interface);--h2-size:1.42em;--h3-font:Georgia,"Songti SC",serif;}
+.inline-title {line-height:1.09;max-inline-size:23ch;letter-spacing:-.041em;margin-block:.45em .72em;}
+body .markdown-rendered h2 {padding-inline-start:.55em;border-inline-start:.28em solid #a96e5f;margin-block-start:1.9em;}
+body .markdown-rendered blockquote {color:#413635;background:#ead5c4;border:0;padding:.48em .82em;max-inline-size:54ch;}
+body .markdown-rendered .callout-title {font-family:var(--font-interface);}
+body .markdown-rendered .callout {border-top:2px solid #7e968f;border-radius:0;}
+body .el-table th {background:#cbd9cf;}
+body .markdown-rendered h1 {max-inline-size:23ch;line-height:1.09;letter-spacing:-.039em;}
+body .markdown-source-view .HyperMD-header-2 {box-shadow:inset 3px 0 #a96e5f;}
+body .markdown-source-view .HyperMD-header-2 .cm-header-2 {margin-inline-start:.4rem;}

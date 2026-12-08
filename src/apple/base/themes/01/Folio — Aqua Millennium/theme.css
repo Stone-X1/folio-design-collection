@@ -1,0 +1,269 @@
+/* Folio / The Design Collection / I: Apple Years
+   Aqua Millennium · 2000–03
+   Light edition. Use the host's default dark appearance in dark mode.
+   The shell is optical material; the reading pane stays opaque. */
+body.theme-light {
+  --aqua-ink: #172737;
+  --aqua-secondary: #3b5068;
+  --aqua-quiet: #526981;
+  --aqua-heading: #172739;
+  --aqua-sheet: #fffefd;
+  --aqua-sheet-end: #f7fafd;
+  --aqua-rail: #eaf3fa;
+  --aqua-case: #e2e9ef;
+  --aqua-edge: #a6bacd;
+  --aqua-rule: #bbcddd;
+  --aqua-link: #075597;
+  --aqua-focus: #0964af;
+  --aqua-sky: #c3e5fa;
+  --aqua-resting-active: #d6e0ea;
+  --aqua-quote: #edf6fb;
+  --aqua-form: #fbfdff;
+  --aqua-blue-ink: #082d56;
+  --aqua-read-width: 700px;
+  --aqua-stripe: repeating-linear-gradient(to bottom, #fff8 0 1px, #6c8da110 1px 2px, transparent 2px 4px);
+  --aqua-cap: linear-gradient(to bottom, #fcfeff 0%, #edf2f7 43%, #e3eaf1 48%, #dce7f0 100%);
+  --aqua-lens: linear-gradient(to bottom, #f1fbff 0%, #cae8ff 42%, #9bcbf4 49%, #9fdeff 100%);
+  --aqua-lens-hover: linear-gradient(to bottom, #f5fcff 0%, #d6edff 42%, #a6d8fb 49%, #ade7ff 100%);
+  --aqua-lens-pressed: linear-gradient(to bottom, #c9e7fc 0%, #a7d3f8 45%, #87c2f3 50%, #a4dbff 100%);
+  --aqua-mould: inset 0 1px 0 #fff9, inset 0 -1px 0 #276eac45, 0 1px 2px #23395220;
+  --aqua-skin: linear-gradient(145deg, #f8fdff 0%, #e7f1fa 50%, #dae9f4 100%);
+  --background-primary: var(--aqua-sheet);
+  --background-primary-alt: var(--aqua-sheet-end);
+  --background-secondary: var(--aqua-case);
+  --background-secondary-alt: var(--aqua-rail);
+  --background-modifier-hover: #b8d4ec66;
+  --background-modifier-border: var(--aqua-rule);
+  --background-modifier-border-hover: #7896b0;
+  --background-modifier-border-focus: var(--aqua-focus);
+  --background-modifier-form-field: var(--aqua-form);
+  --background-modifier-form-field-hover: #fff;
+  --interactive-normal: #f4f9fe;
+  --interactive-hover: #edf6fd;
+  --interactive-accent: #0b62ab;
+  --interactive-accent-hover: #085496;
+  --text-on-accent: #fff;
+  --text-normal: var(--aqua-ink);
+  --text-muted: var(--aqua-secondary);
+  --text-faint: var(--aqua-quiet);
+  --text-accent: var(--aqua-link);
+  --text-accent-hover: #073b6b;
+  --text-selection: #b0dbfa;
+  --link-color: var(--aqua-link);
+  --link-color-hover: #073b6b;
+  --link-external-color: var(--aqua-link);
+  --link-external-color-hover: #073b6b;
+  --link-unresolved-color: #5c4f7d;
+  --link-unresolved-opacity: 1;
+  --link-decoration-thickness: .075em;
+  --caret-color: var(--aqua-focus);
+  --h1-color: var(--aqua-heading);
+  --h2-color: var(--aqua-heading);
+  --h3-color: var(--aqua-secondary);
+  --h4-color: var(--aqua-secondary);
+  --h1-weight: 635;
+  --h2-weight: 625;
+  --h3-weight: 610;
+  --h4-weight: 610;
+  --icon-color: var(--aqua-secondary);
+  --icon-color-hover: var(--aqua-ink);
+  --icon-color-focused: var(--aqua-blue-ink);
+  --icon-opacity: .85;
+  --icon-opacity-hover: 1;
+  --file-line-width: var(--aqua-read-width);
+  --tab-text-color: var(--aqua-secondary);
+  --tab-text-color-active: var(--aqua-heading);
+  --tab-text-color-focused: var(--aqua-secondary);
+  --tab-text-color-focused-active: var(--aqua-heading);
+  --tab-background-active: var(--aqua-sheet);
+  --tab-outline-color: var(--aqua-edge);
+  --nav-item-color: var(--aqua-secondary);
+  --nav-item-color-hover: var(--aqua-ink);
+  --nav-item-color-active: var(--aqua-blue-ink);
+  --nav-item-background-active: var(--aqua-sky);
+  --nav-indentation-guide-color: #aabfd23b;
+  --nav-item-padding: 4px 8px 4px 8px;
+  --nav-item-radius: 6px;
+  --input-radius: 10px;
+  --search-input-radius: 11px;
+  --input-shadow: inset 0 1px 2px #20395a1b;
+  --blockquote-border-color: #6e9bc2;
+  --blockquote-background-color: var(--aqua-quote);
+  --table-header-background: #edf4fa;
+  --table-row-alt-background: #f7fbfe;
+  --table-border-color: #d4e0ea;
+  --table-header-border-color: #bdcfe0;
+}
+
+body.theme-light .workspace,
+body.theme-light .workspace-split.mod-root {
+  background-color: var(--aqua-sheet);
+}
+
+body.theme-light:not(.is-mobile) :is(.titlebar, .workspace-ribbon, .workspace .workspace-tab-header-container) {
+  background-color: var(--aqua-case);
+  background-image: var(--aqua-stripe), var(--aqua-cap);
+  background-repeat: repeat, no-repeat;
+}
+body.theme-light:not(.is-mobile) .workspace .workspace-tab-header-container {
+  border-bottom-color: var(--aqua-edge);
+}
+body.theme-light:not(.is-mobile) .workspace .workspace-ribbon {
+  border-inline-end: 1px solid var(--aqua-rule);
+}
+body.theme-light:not(.is-mobile) .workspace-split.mod-sidedock {
+  background-color: var(--aqua-rail);
+  background-image: var(--aqua-skin);
+}
+body.theme-light:not(.is-mobile) .mod-sidedock :is(.workspace-tabs, .workspace-tab-container, .workspace-leaf, .view-content) {
+  background-color: transparent;
+}
+body.theme-light:not(.is-mobile) .workspace-split.mod-left-split .workspace-tab-container {
+  border-inline-end: 1px solid var(--aqua-edge);
+}
+body.theme-light:not(.is-mobile) .workspace-split.mod-right-split .workspace-tab-container {
+  border-inline-start: 1px solid var(--aqua-edge);
+}
+body.theme-light:not(.is-mobile) .workspace-split.mod-left-split .workspace-sidedock-vault-profile {
+  background-color: var(--aqua-case);
+  background-image: var(--aqua-cap);
+  border-top: 1px solid var(--aqua-rule);
+}
+body.theme-light:not(.is-mobile) .workspace .mod-root .workspace-tab-header.is-active {
+  background-color: var(--aqua-sheet);
+  border-radius: 9px 9px 0 0;
+  box-shadow: 0 -1px 0 var(--aqua-edge), inset 0 1px #fff;
+}
+body.theme-light:not(.is-mobile) .workspace .mod-root .workspace-tab-header.is-active .workspace-tab-header-inner-title {
+  color: var(--aqua-heading);
+  font-weight: 650;
+}
+body.theme-light:not(.is-mobile) .workspace .mod-root .workspace-tab-header:not(.is-active):hover .workspace-tab-header-inner {
+  background-color: #fcfeff8a;
+}
+body.theme-light:not(.is-mobile) .workspace-leaf-content[data-type="markdown"] > .view-header {
+  background: var(--aqua-sheet);
+  border-bottom-color: #dce6ee;
+}
+body.theme-light .workspace-leaf-content[data-type="markdown"] :is(.markdown-preview-view, .markdown-source-view.mod-cm6, .cm-editor) {
+  background-color: var(--aqua-sheet);
+  background-image: none;
+}
+
+/* The index has a selected file; the outline has a reading position. Keep the distinction. */
+body.theme-light:not(.is-mobile) .mod-left-split .nav-file-title.is-active {
+  color: var(--aqua-blue-ink);
+  background-color: var(--aqua-sky);
+  background-image: var(--aqua-lens);
+  box-shadow: inset 0 0 0 1px #377fb57d, var(--aqua-mould);
+  border-radius: 6px;
+  font-weight: 650;
+}
+body.theme-light:not(.is-mobile).is-focused .mod-left-split .nav-file-title.is-active:hover {
+  background-image: var(--aqua-lens-hover);
+}
+body.theme-light:not(.is-focused) .mod-left-split .nav-file-title.is-active,
+body.theme-light:not(.is-mobile) .mod-left-split .nav-file-title.is-active:active {
+  background: var(--aqua-resting-active);
+  box-shadow: inset 0 0 0 1px var(--aqua-edge);
+}
+body.theme-light:not(.is-mobile) .mod-right-split .workspace-leaf-content[data-type="outline"] > .nav-header {
+  padding: 3px 8px 3px 6px;
+  background: transparent;
+}
+body.theme-light:not(.is-mobile) .mod-right-split .workspace-leaf-content[data-type="outline"] > .nav-header .nav-buttons-container {
+  justify-content: flex-end;
+  gap: 2px;
+}
+body.theme-light:not(.is-mobile) .mod-right-split .workspace-leaf-content[data-type="outline"] > .nav-header .nav-action-button {
+  --icon-size: 15px;
+  min-inline-size: 26px;
+  min-block-size: 26px;
+  color: var(--aqua-secondary);
+}
+body.theme-light:not(.is-mobile) .mod-right-split .workspace-leaf-content[data-type="outline"] > .nav-header .nav-action-button.is-active {
+  background-color: var(--aqua-sky);
+  background-image: var(--aqua-lens);
+  box-shadow: inset 0 0 0 1px #377fb57d;
+}
+body.theme-light .mod-right-split .outline .tree-item-self.is-active {
+  background-color: transparent;
+  box-shadow: none;
+  color: var(--aqua-link);
+  font-weight: 650;
+}
+body.theme-light .mod-right-split .outline .tree-item-self.is-active:hover {
+  background-color: var(--background-modifier-hover);
+  box-shadow: none;
+}
+body.theme-light .mod-right-split .outline .tree-item-self.is-active .tree-item-inner {
+  border-inline-start: 2px solid currentColor;
+  margin-inline-start: -6px;
+  padding-inline-start: 4px;
+}
+
+/* An optical capsule belongs to a command, not to every card or paragraph. */
+body.theme-light button.mod-cta:not(:disabled) {
+  background: var(--aqua-lens);
+  background-color: var(--aqua-sky);
+  color: var(--aqua-blue-ink);
+  border: 1px solid #437eaf;
+  border-radius: 999px;
+  box-shadow: var(--aqua-mould);
+  font-weight: 650;
+}
+body.theme-light button.mod-cta:not(:disabled):hover { background-image: var(--aqua-lens-hover); }
+body.theme-light button.mod-cta:not(:disabled):active { background-image: var(--aqua-lens-pressed); }
+body.theme-light .workspace :is(.workspace-tab-header, .tree-item-self, .nav-action-button):focus-visible,
+body.theme-light button.mod-cta:focus-visible {
+  outline: 2px solid var(--aqua-focus);
+  outline-offset: -2px;
+}
+body.theme-light .workspace :is(.markdown-preview-view, .markdown-source-view.mod-cm6) :is(a, .cm-underline):focus-visible {
+  outline: 2px solid var(--aqua-focus);
+  outline-offset: 2px;
+}
+
+body.theme-light .markdown-rendered table {
+  border-collapse: collapse;
+}
+body.theme-light .markdown-rendered:not(.folio-wide-tables) table {
+  max-inline-size: 100%;
+}
+body.theme-light .markdown-rendered.folio-wide-tables .el-table {
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+}
+body.theme-light .markdown-rendered.folio-wide-tables .el-table > table { min-inline-size: max-content; }
+body.theme-light .markdown-rendered :is(th, td) { text-align: start; }
+body.theme-light .markdown-rendered :is(th, td)[align="right"] { text-align: end; }
+body.theme-light .markdown-rendered :is(th, td)[align="center"] { text-align: center; }
+
+@media (prefers-contrast: more) {
+  body.theme-light {
+    --aqua-stripe: none;
+    --aqua-cap: none;
+    --aqua-skin: none;
+    --aqua-lens: none;
+    --aqua-lens-hover: none;
+    --aqua-lens-pressed: none;
+    --aqua-edge: #5c738b;
+    --aqua-rule: #748aa1;
+    --aqua-mould: none;
+  }
+}
+@media (forced-colors: active) {
+  body.theme-light {
+    --aqua-stripe: none;
+    --aqua-cap: none;
+    --aqua-skin: none;
+    --aqua-lens: none;
+    --aqua-lens-hover: none;
+    --aqua-lens-pressed: none;
+    --aqua-mould: none;
+    --aqua-focus: Highlight;
+  }
+  body.theme-light .mod-left-split .nav-file-title.is-active { outline: 1px solid Highlight; outline-offset: -1px; }
+  body.theme-light .workspace :is(.tree-item-self, .nav-action-button):focus-visible,
+  body.theme-light button.mod-cta:focus-visible { outline: 2px solid Highlight; outline-offset: -2px; }
+}

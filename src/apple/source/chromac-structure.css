@@ -1,0 +1,106 @@
+/* Housing rather than wash: upper return and ribbon are dyed plastic, the
+   navigation tray is milk glass, and the paper is independent of both. */
+body.theme-light {
+ --cx-paper:var(--cm-sheet);--cx-frost:var(--cm-milk);--cx-shoulder:var(--cm-seam);
+ --cx-title:#192329;--cx-ink:#202a2d;--cx-muted:#3f4b50;--cx-quiet:#515c61;
+ --cx-deep:var(--cm-ink);--cx-link:var(--cm-ink);--background-secondary:var(--cm-milk);
+ --icon-color:#445159;--icon-color-hover:#202c30;
+}
+body.theme-dark {
+ --cx-paper:var(--cm-night);--cx-frost:var(--cm-nightmilk);--cx-shoulder:var(--cm-nightedge);
+ --cx-title:#f2f3ef;--cx-ink:#e2e4df;--cx-muted:#bec3bf;--cx-quiet:#afb7b2;
+ --cx-deep:var(--cm-ink);--cx-link:var(--cm-pale);
+ --cm-milk:var(--cm-nightmilk);--cm-seam:var(--cm-nightedge);--cm-sheet:var(--cm-night);
+ --icon-color:#cbd0cb;--icon-color-hover:#fff;
+}
+body {
+ --cm-crown:radial-gradient(ellipse var(--cm-lens-size) at var(--cm-lamp),var(--cm-flare) 0%,transparent var(--cm-lens-fall));
+ --cm-cast:linear-gradient(var(--cm-tilt),var(--cm-edge) 0%,var(--cm-belly) var(--cm-knee),var(--cm-well) 84%,var(--cm-edge) 100%);
+ --cm-top:linear-gradient(180deg,#ffffffa0 0%,#ffffff25 7%,transparent 19%,transparent 67%,#ffffff13 73%,#00000013 91%,#0917195c 100%);
+ --cm-pillar:linear-gradient(90deg,var(--cm-edge) 0%,var(--cm-belly) 12%,var(--cm-well) 75%,var(--cm-edge) 100%);
+ --cm-fore:var(--cm-capink);
+ --cm-bezel:linear-gradient(90deg,var(--cm-seam),var(--cm-milk) 2.3%,var(--cm-milk) 97%,var(--cm-seam));
+ --cm-tray-shadow:inset 0 1px 1px #fff8,inset 0 -1px 1px #29303226;
+}
+body:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-container {
+ background:var(--cm-crown),var(--cm-cast);box-shadow:inset 0 1px #fff6;
+ padding-block:2px var(--cm-foot);padding-inline:var(--cm-wall);
+}
+body:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-leaf-content {
+ background:var(--cm-bezel);border-radius:var(--cm-radius);overflow:hidden;
+ box-shadow:0 1px 1px #15292a5c,var(--cm-tray-shadow);
+}
+body:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) :is(.view-content,.nav-files-container,.nav-header){background:transparent;}
+body:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .nav-header {
+ border-block-end:1px solid color-mix(in srgb,var(--cm-seam) 74%,transparent);
+}
+body:not(.is-mobile) .workspace :is(.workspace-tab-header-container,.workspace-tab-header-container-inner),body:not(.is-mobile) .titlebar {
+ --icon-color:var(--cm-fore); --icon-color-hover:var(--cm-fore); --tab-text-color:var(--cm-fore);
+}
+body:not(.is-mobile) .workspace .workspace-tab-header-container,body:not(.is-mobile) .titlebar {
+ background:var(--cm-crown),var(--cm-top),var(--cm-cast);
+ border-block-end:1px solid var(--cm-edge);box-shadow:inset 0 1px #ffffff78,inset 0 -1px #ffffff29;
+}
+body:not(.is-mobile) .workspace-tab-header-container .workspace-tab-header {
+ background:color-mix(in srgb,var(--cm-milk) 92%,var(--cm-seam));color:var(--cx-title);
+ border-radius:var(--cm-tabcap) var(--cm-tabcap) 2px 2px;
+}
+body:not(.is-mobile) .workspace-tab-header-container .workspace-tab-header.is-active{
+ background:var(--cm-sheet);color:var(--cx-title);box-shadow:inset 0 1px #fffb,0 -1px #21354529;
+}
+body:not(.is-mobile) .workspace-tab-header-container .clickable-icon:not(.workspace-tab-header-new-tab) {
+ background:var(--cm-milk);color:var(--cx-ink);border-radius:var(--cm-tabcap);
+}
+body:not(.is-mobile) .workspace-ribbon.mod-left {
+ --icon-color:var(--cm-fore);--icon-color-hover:var(--cm-fore);
+ --icon-color-active:var(--cm-fore);--icon-color-focused:var(--cm-fore);--icon-opacity:.96;
+ background:linear-gradient(90deg,#ffffff36 0%,transparent 10%,transparent 78%,#08222554 99%),var(--cm-pillar);
+ border-inline-end:1px solid var(--cm-edge);
+}
+body:not(.is-mobile) .workspace-ribbon .clickable-icon:hover {background:color-mix(in srgb,var(--cm-capink) 19%,transparent);}
+body:not(.is-mobile) .workspace-sidedock-vault-profile{background:var(--cm-milk);color:var(--cx-ink);}
+body:not(.is-mobile) .mod-left-split .nav-file-title.is-active{
+ background:var(--cx-active);color:var(--cx-title);box-shadow:inset 3px 0 var(--cx-link);border-radius:5px;
+}
+body:not(.is-mobile) .mod-right-split [data-type="outline"] .tree-item-self.is-active{
+ background:transparent; color:var(--cx-link);font-weight:700;box-shadow:none;
+}
+body:not(.is-mobile) .mod-right-split [data-type="outline"] .tree-item-self:hover{background:var(--background-modifier-hover);}
+body:not(.is-mobile) .workspace-split.mod-root .view-header {background:var(--cm-sheet);}
+.markdown-rendered.folio-wide-tables .el-table{overflow-x:auto;overscroll-behavior-inline:contain;}
+.markdown-rendered.folio-wide-tables .el-table>table{min-inline-size:max-content;}
+body.theme-dark {--cm-top:linear-gradient(180deg,#ffffff69 0%,#ffffff13 10%,transparent 34%,transparent 76%,#0813158c 100%);}
+@media(max-width:900px){body:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) .workspace-tab-container{padding-inline:3px;padding-block-end:4px;}}
+@media(forced-colors:active),(prefers-contrast:more){
+ body:not(.is-mobile) .workspace .workspace-tab-header-container,body:not(.is-mobile) .workspace-ribbon.mod-left,body:not(.is-mobile) .titlebar,
+ body:not(.is-mobile) .workspace-split:is(.mod-left-split,.mod-right-split) :is(.workspace-tab-container,.workspace-leaf-content){
+ background:Canvas;color:CanvasText;--cm-fore:CanvasText;--icon-color:CanvasText;box-shadow:none;}
+}
+
+/* 0.2.1 · title ink belongs to the saturated cast rail; the icon belongs to
+   its opaque key, never to the rail behind it. SVG glyphs use currentColor.
+   Repair native app.css's separately coloured .workspace-tab-header-inner-icon
+   for idle/hover/focused/menu-open states on both left AND right tabs. */
+body:not(.is-mobile) .titlebar {
+ --titlebar-text-color:var(--cm-capink);--titlebar-text-color-focused:var(--cm-capink);
+}
+body:not(.is-mobile) .titlebar :is(.titlebar-inner,.titlebar-text){
+ color:var(--cm-capink); opacity:1;
+}
+body:not(.is-mobile) .workspace .workspace-tab-header-container :is(.workspace-tab-header,.clickable-icon) {
+ --icon-color:var(--cx-ink);--icon-color-hover:var(--cx-title);--icon-color-focused:var(--cx-title);
+ --icon-color-active:var(--cx-title);--icon-opacity:1;--icon-opacity-hover:1;--icon-opacity-active:1;
+ --tab-text-color:var(--cx-ink);--tab-text-color-focused:var(--cx-ink);
+ --tab-text-color-active:var(--cx-title);--tab-text-color-focused-active:var(--cx-title);
+ --tab-text-color-focused-highlighted:var(--cx-title);
+}
+body:not(.is-mobile) .workspace .workspace-tab-header-container .workspace-tab-header .workspace-tab-header-inner-icon{
+ color:var(--cx-ink);opacity:1;
+}
+body:not(.is-mobile) .workspace .workspace-tab-header-container .workspace-tab-header:is(:hover,:focus-visible,.has-active-menu,.is-active) .workspace-tab-header-inner-icon {
+ color:var(--cx-title);
+}
+@media (forced-colors:active){
+ body:not(.is-mobile) .titlebar :is(.titlebar-inner,.titlebar-text),
+ body:not(.is-mobile) .workspace .workspace-tab-header-container .workspace-tab-header .workspace-tab-header-inner-icon {color:CanvasText;}
+}

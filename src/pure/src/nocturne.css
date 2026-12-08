@@ -1,0 +1,29 @@
+/* Absolute II: Aperture. A small aperture of light, not a black paper theme. */
+SCOPE {
+ --paper:#212129;--frame:#14151a;--raised:#2d2d36;--ink:#e1e1e9;--sub:#b1b1c0;--quiet:#999aa9;
+ --rule:#393943;--edge:#60606c;--hover:#303039;--select:#3b3a46;
+ --act:#d1c1e6;--act-hot:#e8d6fb;--act-text:#201d26;--range:#494556;--highlight:#484331;--danger:#f1b1a2;
+ --font-text-theme:"Charter","Iowan Old Style","Noto Serif CJK SC","Songti SC",Georgia,serif;
+ --inline-title-font:var(--font-interface-theme);--inline-title-size:clamp(1.95em,3vw,2.52em);--inline-title-weight:615;
+ --inline-title-line-height:1.22;--inline-title-color:#faf9fd;
+ --h1-font:var(--font-interface-theme);--h2-font:var(--font-interface-theme);--h3-font:var(--font-interface-theme);
+ --h1-size:1.77em;--h2-size:1.26em;--h3-size:1.06em;--h1-weight:610;--h2-weight:655;--h3-weight:690;
+ --h2-color:#e8e5ed;--h3-color:#c4c3d0;--p-spacing:.94em;--heading-spacing:1.46em;--callout-radius:0px;
+}
+SCOPE .markdown-preview-view{--line-height-normal:1.75;}
+SCOPE .inline-title{max-inline-size:20em;text-wrap:balance;margin-block-end:.6em;}
+SCOPE .workspace-split.mod-left-split .nav-folder-title {font-weight:590;}
+SCOPE [data-type="file-explorer"] .nav-file-title.is-active{background:var(--ink);color:var(--frame);font-weight:635;border-radius:2px;}
+SCOPE [data-type="file-explorer"] .nav-file-title.is-active :is(.nav-file-title-content,.nav-file-tag){color:inherit;}
+SCOPE [data-type="outline"] :is(.tree-item-self.is-active,[aria-current="location"]){background:none;color:var(--act-hot);font-weight:700;box-shadow:inset 2px 0 var(--act);}
+SCOPE .mod-root .workspace-tab-header.is-active .workspace-tab-header-inner-title{font-weight:630;}
+SCOPE .mod-root .view-header{background:var(--paper);border-bottom-color:transparent;}
+SCOPE .markdown-rendered blockquote{border:0;padding:.3em 0 .3em 1.25em;color:var(--sub);font-size:1.04em;}
+SCOPE .callout{--callout-color:190,190,207;border:0;background:var(--raised);}
+SCOPE .callout[data-callout="warning"]{--callout-color:241,177,162;border-inline-start:3px solid var(--danger);}
+SCOPE .callout-title{font-family:var(--font-interface-theme);}
+SCOPE .markdown-rendered table{font-family:var(--font-interface-theme);}
+SCOPE .markdown-rendered table :is(th,td){padding:.50em .69em;border:0;border-block-end:1px solid var(--rule);}
+SCOPE .markdown-rendered table th{background:var(--raised);color:#eeeef3;font-weight:665;}
+SCOPE .markdown-rendered table tbody tr:hover{background:var(--raised);}
+SCOPE .metadata-container{--metadata-label-text-color:var(--quiet);}

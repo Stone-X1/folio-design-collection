@@ -1,0 +1,13 @@
+/* Night Windows: very little light except the headline, a margin voice, and one local reflection. */
+body {--inline-title-font:Georgia,"Songti SC",serif;--inline-title-size:2.15em;--inline-title-weight:580;--h1-font:var(--font-text-theme);--h2-font:var(--font-interface);--h2-size:1.38em;}
+.inline-title {line-height:1.23;max-inline-size:29ch;letter-spacing:-.025em;padding-block: .7em .3em;}
+body .markdown-rendered h2 {margin-block-start:2.1em;color:#d9e3df;}
+body .markdown-rendered blockquote {font-family:Georgia,"Songti SC",serif;border:0;border-inline-start:2px solid #b18e77;padding:.45em 1em;color:#e1cdb1;}
+body .markdown-rendered .callout-title {font-family:var(--font-interface);}
+body .markdown-rendered .callout {background:#2b3e3e;}
+body .el-table th {background:#344b4d;}
+body .mod-left-split .nav-file-title.is-active {box-shadow:inset 2px 0 #c4a089;}
+body .markdown-rendered h1 {max-inline-size:29ch;line-height:1.21;letter-spacing:-.025em;color:#f0debb;}
+body .markdown-rendered .callout[data-callout="quote"] {background:#dacdb4;color:#253336;}
+body .markdown-rendered .callout[data-callout="quote"] .callout-title {color:#263739;}
+body .markdown-rendered .callout[data-callout="quote"] a {color:#294f5c;}

@@ -1,0 +1,24 @@
+/* Absolute I: Interval. The dark tab is a position, not a dark chrome. */
+SCOPE {
+  --paper:#fffefa;--raised:#f7f6f1;--frame:#edede9;--ink:#1e1f23;--sub:#515156;--quiet:#626267;
+  --rule:#d3d2cd;--edge:#a7a6a2;--hover:#e3e2de;--select:#dad8d2;
+  --act:#88304c;--act-hot:#642239;--act-text:#ffffff;--range:#e7cfdb;--highlight:#f1e2c5;--danger:#8d2c31;
+  --font-text-theme:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans CJK SC",sans-serif;
+  --inline-title-size:clamp(2.3em,4vw,3.42em);--inline-title-weight:440;--inline-title-line-height:1.13;
+  --inline-title-color:var(--ink);--h1-weight:610;--h1-size:1.79em;--h2-weight:635;--h2-size:1.37em;--h3-size:1.14em;--h3-weight:630;
+  --p-spacing:1.02em;--heading-spacing:1.65em;--callout-radius:0px;--list-indent:1.6em;
+}
+SCOPE .markdown-preview-view{--line-height-normal:1.75;}
+SCOPE .inline-title {text-wrap:balance;letter-spacing:-.044em;max-inline-size:19em;margin-block-end:.85em;}
+SCOPE .inline-title:lang(zh){letter-spacing:normal;}
+SCOPE .mod-root .workspace-tab-header.is-active{background:var(--ink);--tab-text-color-focused-active-current:var(--paper);--tab-text-color-active:var(--paper);--tab-text-color-focused-active:var(--paper);--icon-color:var(--paper);}
+SCOPE .mod-root .workspace-tab-header.is-active :is(.workspace-tab-header-inner-title,.workspace-tab-header-inner-icon,.workspace-tab-header-inner-close-button){color:var(--paper);}
+SCOPE [data-type="file-explorer"] .nav-file-title.is-active {border-radius:0;background:var(--paper);font-weight:670;box-shadow:inset 3px 0 var(--ink);}
+SCOPE [data-type="outline"] :is(.tree-item-self.is-active,[aria-current="location"]){color:var(--act);background:transparent;font-weight:690;}
+SCOPE .markdown-rendered blockquote{border:0;border-inline-start:2px solid var(--edge);padding-inline-start:1.2em;color:var(--sub);}
+SCOPE .callout {--callout-color:71,73,79;background:var(--raised);border:0;border-inline-start:2px solid var(--edge);padding:.65em 1.1em;}
+SCOPE .callout[data-callout="warning"] {--callout-color:136,48,76;border-inline-start:4px solid var(--act);}
+SCOPE .markdown-rendered table :is(th,td){border:0;border-block-end:1px solid var(--rule);padding:.53em .72em;}
+SCOPE .markdown-rendered table th{border-block-start:2px solid var(--ink);background:var(--paper);font-size:.92em;}
+SCOPE .markdown-rendered table tr:last-child td{border-block-end:1px solid var(--edge);}
+SCOPE .image-embed img{border-radius:0;}

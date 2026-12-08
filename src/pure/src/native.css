@@ -1,0 +1,60 @@
+/* Common functional grammar only. No color, geometry, font size or palette lives here. */
+SCOPE{
+  --background-primary:var(--paper);--background-primary-alt:var(--raised);
+  --background-secondary:var(--frame);--background-secondary-alt:var(--frame);
+  --background-modifier-border:var(--rule);--background-modifier-border-hover:var(--edge);
+  --background-modifier-border-focus:var(--act);--background-modifier-hover:var(--hover);
+  --background-modifier-active-hover:var(--select);
+  --text-normal:var(--ink);--text-muted:var(--sub);--text-faint:var(--quiet);
+  --text-accent:var(--act);--text-accent-hover:var(--act-hot);--text-on-accent:var(--act-text);
+  --text-selection:var(--range);--text-highlight-bg:var(--highlight);--text-error:var(--danger);
+  --interactive-normal:var(--raised);--interactive-hover:var(--hover);
+  --interactive-accent:var(--act);--interactive-accent-hover:var(--act-hot);
+  --link-color:var(--act);--link-color-hover:var(--act-hot);--link-external-color:var(--act);--link-external-color-hover:var(--act-hot);
+  --link-unresolved-color:var(--sub);--icon-color:var(--sub);--icon-color-hover:var(--ink);
+  --icon-color-active:var(--act);--caret-color:var(--ink);
+  --tab-container-background:var(--frame);--tab-background-active:var(--paper);
+  --tab-text-color:var(--quiet);--tab-text-color-focused:var(--sub);
+  --tab-text-color-active:var(--ink);--tab-text-color-focused-active:var(--ink);--tab-text-color-focused-active-current:var(--ink);
+  --titlebar-background:var(--frame);--titlebar-background-focused:var(--frame);
+  --tab-curve:0px;--tab-outline-width:0px;--tab-radius-active:0px;--tab-radius:0px;
+  --tab-divider-color:var(--rule);--titlebar-border-color:var(--rule);
+  --nav-item-color:var(--sub);--nav-item-color-hover:var(--ink);--nav-item-color-active:var(--ink);
+  --nav-item-background-hover:var(--hover);--nav-item-background-active:var(--select);
+  --nav-item-children-padding-start:8px;--nav-indentation-guide-width:0px;
+  --table-border-color:var(--rule);--table-header-background:var(--raised);--table-header-color:var(--ink);
+  --bases-table-container-border-width:0px;--bases-table-header-background:var(--raised);
+  --bases-table-header-background-hover:var(--hover);--bases-table-cell-background-active:var(--select);
+  --bases-cards-background:var(--paper);--bases-cards-border-color:var(--rule);--bases-cards-shadow:none;
+  --status-bar-background:var(--frame);--status-bar-border-width:0px;--status-bar-text-color:var(--sub);
+  --input-focus-border-color:var(--act);--input-focus-outline:2px solid var(--act);
+  --scrollbar-thumb-bg:var(--edge);--scrollbar-active-thumb-bg:var(--sub);
+  --font-interface-theme:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  --font-monospace-theme:"SFMono-Regular",Menlo,Consolas,monospace;
+}
+SCOPE :is(.workspace-ribbon,.workspace-split.mod-left-split,.workspace-split.mod-right-split,
+.workspace-split.mod-left-split .workspace-leaf-content,.workspace-split.mod-right-split .workspace-leaf-content,
+.workspace-split.mod-left-split .view-content,.workspace-split.mod-right-split .view-content,
+.nav-files-container,.nav-header,.workspace-tab-header-container){background-color:var(--frame);}
+SCOPE .mod-root .workspace-tab-header.is-active{background:var(--paper);}
+SCOPE :is(.markdown-preview-view,.markdown-source-view){--file-line-width:700px;}
+SCOPE :is(.markdown-preview-view,.markdown-source-view,.markdown-source-view .cm-editor){background-color:var(--paper);color:var(--ink);}
+SCOPE :is(.markdown-preview-view,.markdown-source-view) :lang(zh){line-break:strict;word-break:normal;letter-spacing:normal;}
+SCOPE .markdown-reading-view .markdown-preview-sizer > .el-table{max-inline-size:100%;min-inline-size:0;overflow-x:auto;}
+SCOPE .markdown-reading-view .markdown-preview-sizer > .el-table > table{inline-size:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;}
+SCOPE .markdown-reading-view .markdown-preview-sizer > .el-table > table :is(th,td){vertical-align:top;}
+SCOPE .markdown-reading-view .markdown-preview-sizer > .el-table > table :is(th,td):not([align],[style*="text-align"]){text-align:start;}
+SCOPE .markdown-reading-view .markdown-preview-sizer > .el-table > table:has(>thead>tr>th:nth-child(6)),
+SCOPE .markdown-reading-view .markdown-preview-view.pale-wide-table .markdown-preview-sizer > .el-table > table{min-inline-size:max(100%,46rem);}
+SCOPE .markdown-source-view .cm-editor .cm-table-widget{max-inline-size:100%;overflow-x:auto;}
+SCOPE .markdown-source-view .cm-editor .cm-table-widget table:has(>thead>tr>th:nth-child(6)),
+SCOPE .markdown-source-view.pale-wide-table .cm-editor .cm-table-widget table{min-inline-size:46rem;}
+SCOPE .math-block{max-inline-size:100%;overflow-x:auto;}
+SCOPE [data-type="outline"] :is(.tree-item-self,.tree-item-inner,.outline-heading-link){text-decoration:none;}
+SCOPE :is(a,button,summary,input,.tree-item-self,.nav-file-title,.nav-folder-title,.el-table,.workspace-tab-header):focus-visible{outline:2px solid var(--act);outline-offset:1px;}
+SCOPE .markdown-rendered :is(.internal-link,.external-link){text-underline-offset:.16em;}
+@media(forced-colors:active){SCOPE :focus-visible{outline-color:Highlight;}}
+@media print{
+ SCOPE .markdown-reading-view .markdown-preview-sizer > .el-table{overflow-x:visible;}
+ SCOPE .markdown-reading-view .markdown-preview-sizer > .el-table > table{min-inline-size:0;}
+}

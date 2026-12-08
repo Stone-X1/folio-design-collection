@@ -1,0 +1,154 @@
+/* Chromac / Strawberry — 1999 first color range. Colour is carried in a raspberry rim; the inner writing panel is pale frost, not pink candy. */
+body.theme-light{
+  --cx-paper:#fff8f9;
+  --cx-frost:#faeef1;
+  --cx-shoulder:#f2dde4;
+  --cx-glint:#fffdfd;
+  --cx-title:#462435;
+  --cx-ink:#4a303b;
+  --cx-muted:#674958;
+  --cx-quiet:#725160;
+  --cx-shell:#a84364;
+  --cx-lit:#ffbdd2;
+  --cx-refraction:#ae6681;
+  --cx-depth:#6a2c45;
+  --cx-link:#922c52;
+  --cx-active:#f7d4e0;
+  --cx-rule:#805b6a;
+}
+body.theme-dark{
+  --cx-paper:#291c24;
+  --cx-frost:#38202c;
+  --cx-shoulder:#4c2c39;
+  --cx-glint:#fffbfe;
+  --cx-title:#ffedf4;
+  --cx-ink:#f4dce7;
+  --cx-muted:#dbb8ca;
+  --cx-quiet:#c9a5b8;
+  --cx-shell:#ca6f95;
+  --cx-lit:#923957;
+  --cx-refraction:#663a55;
+  --cx-depth:#3f1a2d;
+  --cx-link:#ffc4dd;
+  --cx-active:#583043;
+  --cx-rule:#9e627b;
+}
+/* Chromac: original CSS surfaces, no masks or images derived from Apple. */
+body{
+  --background-primary:var(--cx-paper);
+  --background-primary-alt:var(--cx-frost);
+  --background-secondary:var(--cx-frost);
+  --background-secondary-alt:var(--cx-shoulder);
+  --text-normal:var(--cx-ink);
+  --text-muted:var(--cx-muted);
+  --text-faint:var(--cx-quiet);
+  --h1-color:var(--cx-title); --h2-color:var(--cx-title);
+  --h3-color:var(--cx-title); --h4-color:var(--cx-title);
+  --link-color:var(--cx-link); --link-external-color:var(--cx-link);
+  --link-unresolved-color:var(--cx-link);
+  --text-accent:var(--cx-link); --text-accent-hover:var(--cx-link);
+  --background-modifier-border:color-mix(in srgb,var(--cx-rule) 42%,var(--cx-paper));
+  --background-modifier-border-hover:var(--cx-rule);
+  --background-modifier-hover:color-mix(in srgb,var(--cx-active) 70%,var(--cx-paper));
+  --background-modifier-active-hover:var(--cx-active);
+  --background-modifier-form-field:var(--cx-paper);
+  --text-selection:var(--cx-active);
+  --nav-item-color:var(--cx-muted);
+  --nav-item-color-hover:var(--cx-title);
+  --nav-item-color-active:var(--cx-title);
+  --nav-item-background-active:var(--cx-active);
+  --nav-item-background-hover:var(--background-modifier-hover);
+  --tab-background-active:var(--cx-paper);
+  --tab-text-color:var(--cx-muted); --tab-text-color-active:var(--cx-title);
+  --titlebar-background:var(--cx-frost);
+  --titlebar-background-focused:var(--cx-shoulder);
+  --interactive-accent:var(--cx-deep);
+  --interactive-accent-hover:var(--cx-deep);
+  --text-on-accent:#fff;
+  --indentation-guide-color:var(--background-modifier-border);
+  --tab-radius-active:12px 12px 3px 3px;
+  --radius-s:7px;
+  --radius-m:10px;
+  --radius-l:15px;
+  --file-line-width:700px;
+}
+body.theme-dark{--text-on-accent:#fff}
+.workspace{
+  background:var(--cx-frost);
+}
+.workspace-ribbon.mod-left{
+  background:
+    linear-gradient(90deg,
+      color-mix(in srgb,var(--cx-lit) 46%,var(--cx-frost)),
+      color-mix(in srgb,var(--cx-frost) 95%,transparent) 63%,
+      color-mix(in srgb,var(--cx-refraction) 38%,var(--cx-frost))),
+    linear-gradient(180deg,var(--cx-lit),var(--cx-shell) 62%,var(--cx-depth));
+  border-right:1px solid color-mix(in srgb,var(--cx-rule) 56%,var(--cx-frost));
+}
+.workspace-split.mod-left-split,.workspace-split.mod-right-split{
+  /* Frost is a separate, lower-contrast front plate over the colored shell. */
+  background:
+    linear-gradient(112deg,color-mix(in srgb,var(--cx-shoulder) 50%,var(--cx-frost)),transparent 58%),
+    linear-gradient(90deg,var(--cx-frost) 4%,color-mix(in srgb,var(--cx-frost) 88%,var(--cx-refraction)) 96%);
+}
+.workspace-split.mod-left-split .workspace-leaf,
+.workspace-split.mod-right-split .workspace-leaf,
+.workspace-split.mod-left-split .workspace-leaf-content,
+.workspace-split.mod-right-split .workspace-leaf-content,
+.workspace-split.mod-left-split .view-content,
+.workspace-split.mod-right-split .view-content{
+  background:transparent;
+}
+.workspace-tab-header-container{
+  /* Specular shoulder + compressed edge + depth, like a single moulded rail. */
+  background:
+    radial-gradient(ellipse 70% 180% at 15% -58%,color-mix(in srgb,var(--cx-lit) 60%,transparent) 0%,transparent 70%),
+    linear-gradient(180deg,color-mix(in srgb,var(--cx-lit) 70%,var(--cx-shoulder)) 0%,
+      var(--cx-shoulder) 17%,color-mix(in srgb,var(--cx-shell) 57%,var(--cx-shoulder)) 64%,
+      color-mix(in srgb,var(--cx-refraction) 84%,var(--cx-shell)) 84%,
+      color-mix(in srgb,var(--cx-depth) 38%,var(--cx-refraction)) 100%);
+  border-bottom:1px solid color-mix(in srgb,var(--cx-rule) 80%,var(--cx-refraction));
+  box-shadow:inset 0 1px 0 color-mix(in srgb,var(--cx-glint) 72%,transparent),inset 0 -1px 0 color-mix(in srgb,var(--cx-depth) 26%,transparent);
+}
+/* Give control labels their own frost rather than rely on saturated shell contrast. */
+.workspace-tab-header-container .workspace-tab-header{
+  color:var(--cx-title);
+  background:color-mix(in srgb,var(--cx-frost) 91%,var(--cx-shoulder));
+  border-radius:9px 9px 3px 3px;
+}
+.workspace-tab-header-container .workspace-tab-header.is-active{
+  color:var(--cx-title);
+  background:var(--cx-paper);
+  box-shadow:inset 0 1px 0 var(--cx-glint),0 1px 1px color-mix(in srgb,var(--cx-title) 15%,transparent);
+}
+.workspace-tab-header-container .clickable-icon{
+  color:var(--cx-title); background:color-mix(in srgb,var(--cx-frost) 92%,var(--cx-shoulder));
+  border-radius:6px;
+}
+.workspace-split.mod-root .workspace-leaf-content,
+.workspace-split.mod-root .view-content,
+.workspace-split.mod-root .view-header,
+.markdown-source-view,.markdown-preview-view{
+  background:var(--cx-paper);
+}
+.view-header{border-bottom:1px solid var(--background-modifier-border)}
+.cm-s-obsidian .cm-line,.markdown-rendered{color:var(--cx-ink)}
+.markdown-rendered :is(h1,h2,h3,h4){color:var(--cx-title)}
+.markdown-rendered a,.cm-s-obsidian span.cm-hmd-internal-link{color:var(--cx-link)}
+.nav-file-title.is-active,.nav-folder-title.is-active{
+  border-radius:6px;
+  box-shadow:inset 2px 0 0 var(--cx-link);
+}
+.workspace-leaf a:focus-visible,.workspace-leaf button:focus-visible,
+.workspace-tab-header:focus-visible,.clickable-icon:focus-visible,
+.nav-file-title:focus-visible,.nav-folder-title:focus-visible{
+  outline:2px solid var(--cx-link);
+  outline-offset:2px;
+}
+/* No CodeMirror selection-layer overrides: this is a material theme, not a seam fix. */
+@media(forced-colors:active){
+  .workspace-tab-header-container,.workspace-ribbon.mod-left,
+  .workspace-split.mod-left-split,.workspace-split.mod-right-split{
+    background:Canvas; color:CanvasText; box-shadow:none;
+  }
+}

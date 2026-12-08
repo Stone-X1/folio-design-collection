@@ -1,0 +1,52 @@
+/* Absolute III: Value Scale. The paper stays middle-light, type goes black
+   and white is saved for the currently addressed object. No hue cues. */
+SCOPE {
+ --paper:#e4e4e4;--frame:#d0d0d0;--raised:#eeeeee;--ink:#1e1e1e;--sub:#414141;--quiet:#525252;
+ --rule:#b5b5b5;--edge:#888888;--hover:#c4c4c4;--select:#bbbbbb;
+ --act:#222222;--act-hot:#000000;--act-text:#ffffff;--range:#b1b1b1;--highlight:#f7f7f7;--danger:#141414;
+ --font-text-theme:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans CJK SC",sans-serif;
+ --inline-title-size:2.28em;--inline-title-weight:740;--inline-title-line-height:1.20;--h1-size:1.63em;--h1-weight:735;
+ --h2-size:1.31em;--h2-weight:690;--h3-size:1.13em;--h3-weight:670;
+ --p-spacing:.97em;--heading-spacing:1.45em;
+ --accent-h:0;--accent-s:0%;--accent-l:19%;--color-accent-hsl:0,0%,19%;
+ --color-accent:#303030;--color-accent-1:#3b3b3b;--color-accent-2:#242424;
+ --color-red:#393939;--color-orange:#494949;--color-yellow:#555555;--color-green:#484848;--color-cyan:#484848;--color-blue:#434343;--color-purple:#424242;--color-pink:#474747;
+ --color-red-rgb:57,57,57;--color-orange-rgb:73,73,73;--color-yellow-rgb:85,85,85;--color-green-rgb:72,72,72;--color-cyan-rgb:72,72,72;--color-blue-rgb:67,67,67;--color-purple-rgb:66,66,66;--color-pink-rgb:71,71,71;
+ --checkbox-color:var(--ink);--checkbox-color-hover:#373737;--checkbox-marker-color:#ffffff;--color-base-00:#e4e4e4;--color-base-05:#dedede;--color-base-10:#d8d8d8;--color-base-20:#d0d0d0;--color-base-25:#bfbfbf;--color-base-30:#adadad;--color-base-35:#9b9b9b;--color-base-40:#888888;--color-base-50:#696969;--color-base-60:#575757;--color-base-70:#414141;--color-base-100:#1e1e1e;
+ --code-keyword:#242424;--code-operator:#262626;--code-function:#494949;--code-string:#414141;--code-comment:#575757;--code-value:#303030;--code-important:#131313;--code-property:#383838;--code-punctuation:#515151;--code-tag:#252525;
+ --text-success:#3c3c3c;--text-warning:#323232;--tag-color:#383838;--tag-background:#d3d3d3;--tag-color-hover:#151515;--tag-background-hover:#c7c7c7;
+ --background-modifier-error:#252525;--background-modifier-success:#555555;--text-on-accent-inverted:#ffffff;
+ --callout-color:60,60,60;
+}
+SCOPE .markdown-preview-view{--line-height-normal:1.72;}
+SCOPE .inline-title{max-inline-size:22em;text-wrap:balance;letter-spacing:-.032em;margin-block-end:.8em;}
+SCOPE .inline-title:lang(zh){letter-spacing:normal;}
+SCOPE .mod-root .workspace-tab-header.is-active{background:#ffffff;--tab-text-color-focused-active-current:#161616;}
+SCOPE [data-type="file-explorer"] .nav-file-title.is-active{color:#fff;background:#222;font-weight:655;border-radius:0;}
+SCOPE [data-type="file-explorer"] .nav-file-title.is-active :is(.nav-file-tag,.nav-file-title-content){color:inherit;}
+SCOPE [data-type="outline"] :is(.tree-item-self.is-active,[aria-current="location"]){color:#171717;background:#fff;border-radius:0;font-weight:710;}
+SCOPE .markdown-rendered :is(.internal-link,.external-link){text-decoration:underline;text-decoration-style:solid;text-decoration-thickness:1px;}
+SCOPE .markdown-rendered .external-link{text-decoration-style:dotted;}
+SCOPE .markdown-rendered blockquote{border:0;border-inline-start:3px solid #686868;background:none;padding-inline-start:1em;}
+SCOPE .callout[data-callout]{--callout-color:63,63,63;border:0;border-radius:0;background:#eeeeee;}
+SCOPE .callout[data-callout="warning"],SCOPE .callout[data-callout="danger"] {--callout-color:25,25,25;border-inline-start:5px double #252525;}
+SCOPE .callout[data-callout="tip"]{border-inline-start:2px solid #626262;}
+SCOPE .markdown-rendered table :is(td,th){border:0;border-block-end:1px solid var(--rule);padding:.43em .65em;}
+/* A header is one dark band. Obsidian 1.15.1 paints even-numbered th cells
+   separately, so put ink on the row and bind the alternate cell only inside
+   the head. Ordinary body rows, Bases cards and the native selection overlay
+   retain their own colors. The chooser and caret remain visible on the band. */
+SCOPE :is(.markdown-rendered,.cm-table-widget,.cm-html-embed) thead{
+ --table-header-background:#363636;--table-header-background-hover:#363636;
+ --table-header-color:#ffffff;--table-column-alt-background:transparent;
+ --caret-color:#ffffff;--table-selection-border-color:#828282;
+}
+SCOPE :is(.markdown-rendered,.cm-table-widget,.cm-html-embed) thead tr{background-color:var(--table-header-background);}
+SCOPE :is(.markdown-rendered,.cm-table-widget,.cm-html-embed) thead th{background-color:transparent;color:var(--table-header-color);letter-spacing:normal;}
+SCOPE .markdown-rendered table th :is(.internal-link,.external-link){color:inherit;}
+SCOPE .markdown-rendered table tr:nth-child(even) td{background:#e9e9e9;}
+SCOPE :is(.token.keyword,.token.important,.cm-keyword){font-weight:670;}
+SCOPE :is(.token.comment,.cm-comment){font-style:italic;}
+SCOPE .markdown-rendered mark{border-block-end:1px solid #585858;}
+SCOPE :is(.menu-item.is-selected,.suggestion-item.is-selected){background:#fff;color:#191919;}
+/* No grayscale filter: a painting, album jacket, or map keeps its own colors. */

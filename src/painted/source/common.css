@@ -1,0 +1,77 @@
+/* Shared only where behavior is common. Sheet-specific layout follows. */
+body:is(.theme-light,.theme-dark) {
+ --background-primary:var(--p-paper);--background-primary-alt:var(--p-note);
+ --background-secondary:var(--p-chrome);--background-secondary-alt:var(--p-chrome);
+ --background-modifier-border:var(--p-rule);--background-modifier-border-hover:var(--p-muted);--divider-color:var(--p-rule);
+ --text-normal:var(--p-ink);--text-muted:var(--p-muted);--text-faint:var(--p-muted);
+ --titlebar-text-color:var(--p-chromeMuted);--titlebar-text-color-focused:var(--p-chromeInk);
+ --titlebar-background:var(--p-chrome);--titlebar-background-focused:var(--p-chrome);
+ --vault-profile-color:var(--p-chromeMuted);--vault-profile-color-hover:var(--p-chromeInk);
+ --text-accent:var(--p-link);--text-accent-hover:var(--p-link);
+ --link-color:var(--p-link);--link-color-hover:var(--p-link);--link-external-color:var(--p-link);--link-unresolved-color:var(--p-muted);
+ --text-selection:var(--p-selection);--caret-color:var(--p-ink);
+ --background-modifier-hover:color-mix(in srgb,var(--p-ink) 8%,transparent);
+ --background-modifier-active-hover:color-mix(in srgb,var(--p-ink) 12%,transparent);
+ --h1-color:var(--p-headline);--h2-color:var(--p-headline);--h3-color:var(--p-ink);--h4-color:var(--p-ink);
+ --inline-title-color:var(--p-headline);--code-background:var(--p-note);--code-normal:var(--p-ink);
+ --file-line-width:700px;--table-header-color:var(--p-ink);--table-header-background:var(--p-note);--table-border-color:var(--p-rule);
+ --font-text-theme:var(--p-type);--text-highlight-bg:var(--p-selection);
+ --p-grain-content:"";
+ --p-grain-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 150 150' width='150' height='150' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.91' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23888' filter='url(%23n)' d='M0 0h150v150H0z'/%3E%3C/svg%3E");
+}
+body :is(.workspace-ribbon,.status-bar,.titlebar,.workspace-tab-header-container,.mod-left-split,.mod-right-split) {
+ --text-normal:var(--p-chromeInk);--text-muted:var(--p-chromeMuted);--text-faint:var(--p-chromeMuted);
+ --icon-color:var(--p-chromeMuted);--icon-color-hover:var(--p-chromeInk);--icon-color-active:var(--p-locate);--icon-color-focused:var(--p-locate);
+ --background-primary:var(--p-chrome);--background-secondary:var(--p-chrome);--background-secondary-alt:var(--p-chrome);
+ --background-modifier-border:color-mix(in srgb,var(--p-chromeMuted) 28%,var(--p-chrome));
+ --background-modifier-hover:color-mix(in srgb,var(--p-chrome) 76%,var(--p-chromeSelected));
+ --background-modifier-active-hover:var(--p-chromeSelected);
+ --nav-item-color:var(--p-chromeMuted);--nav-item-color-hover:var(--p-chromeInk);--nav-item-color-active:var(--p-chromeInk);
+ --nav-item-background-active:var(--p-chromeSelected);--nav-item-background-hover:var(--background-modifier-hover);
+ --tab-text-color:var(--p-chromeMuted);--tab-text-color-focused:var(--p-chromeInk);
+ --interactive-normal:var(--p-chrome);--interactive-hover:var(--p-chromeSelected);
+ color:var(--p-chromeInk);background-color:var(--p-chrome);
+}
+body :is(.mod-left-split,.mod-right-split) :is(.workspace-tabs,.workspace-leaf,.workspace-leaf-content,.view-content,.nav-files-container,.outline,.workspace-tab-header.is-active) {background-color:var(--p-chrome);}
+body :is(.mod-left-split,.mod-right-split) .tree-item-children {border-inline-start:0;}
+body .mod-root .workspace-tab-header.is-active {background-color:var(--p-paper);color:var(--p-ink);--icon-color:var(--p-muted);}
+body .mod-root .workspace-tab-header.is-active .workspace-tab-header-inner-title {color:var(--p-ink);}
+body .mod-root .workspace-tab-header.is-active:not(.mod-active) .workspace-tab-header-inner-title {color:var(--p-muted);}
+body .view-header {box-shadow:none;}
+body .mod-root .view-header {--background-secondary:var(--p-paper);--icon-color:var(--p-muted);--icon-color-hover:var(--p-ink);background-color:var(--p-paper);}
+body :is(.workspace-ribbon,.status-bar,.titlebar) {border-color:transparent;}
+body .mod-left-split .nav-file-title.is-active {color:var(--p-chromeInk);background:var(--p-chromeSelected);font-weight:620;}
+body .mod-right-split .outline :is(.is-active,.mod-active,[aria-current="true"]) > .tree-item-inner,
+body .mod-right-split .outline .tree-item-self[aria-selected="true"] > .tree-item-inner {color:var(--p-locate);font-weight:700;}
+body .mod-right-split .outline .tree-item-self {border:0;}
+body :is(.workspace-ribbon,.status-bar,.workspace-tab-header-container,.mod-left-split,.mod-right-split) :focus-visible {outline:2px solid var(--p-locate);outline-offset:-2px;}
+body .mod-root :is(a,button,.clickable-icon,[tabindex]):focus-visible {outline:2px solid var(--p-link);outline-offset:2px;}
+body .mod-root .markdown-preview-view a {text-decoration-thickness:1px;text-underline-offset:.16em;}
+body :is(.nav-file-title,.nav-folder-title,.workspace-tab-header):is(.is-drag-over,.is-drag-target){outline:2px dashed var(--p-locate);outline-offset:-2px;}
+body .markdown-rendered mark {color:var(--p-ink);}
+body .mod-root .is-readable-line-width {--file-line-width:700px;}
+body .markdown-reading-view .markdown-preview-sizer > .el-table {max-inline-size:100%;overflow-x:auto;overscroll-behavior-inline:contain;}
+body .markdown-reading-view .markdown-preview-sizer > .el-table > table {inline-size:max-content;max-inline-size:100%;margin:1em auto 1.4em;border-collapse:collapse;font-variant-numeric:tabular-nums;}
+body .markdown-reading-view .markdown-preview-sizer > .el-table :is(td,th) {border:0;border-block-end:1px solid var(--p-rule);padding:.43em .75em;}
+body .markdown-reading-view .markdown-preview-sizer > .el-table:has(th:nth-child(7)) > table,
+body .markdown-preview-view:is(.pale-wide-table,.folio-wide-tables) .el-table:has(th:nth-child(6)) > table {min-inline-size:max-content;white-space:nowrap;}
+body .markdown-rendered .callout {--callout-radius:1px;--callout-border-width:0;background:var(--p-note);}
+body .markdown-rendered .callout:not([data-callout="warning"]):not([data-callout="danger"]):not([data-callout="failure"]):not([data-callout="caution"]) .callout-title {color:var(--p-ink);}
+body .markdown-rendered .callout:is([data-callout="warning"],[data-callout="danger"],[data-callout="failure"],[data-callout="caution"]){border-inline-start:3px solid rgb(var(--callout-color));}
+body .markdown-rendered .callout:is([data-callout="warning"],[data-callout="danger"],[data-callout="failure"],[data-callout="caution"]) .callout-title {color:var(--p-ink);}
+body .cm-editor .cm-selectionBackground {background:var(--p-selection)!important;}
+body.pp-painted-grain .workspace::after {content:"";position:absolute;inset:0;pointer-events:none;z-index:1000;background-image:var(--p-grain-image);background-size:150px 150px;opacity:.066;}
+@media (forced-colors:active),print {body.pp-painted-grain .workspace::after {display:none;}}
+@media (forced-colors:active){body :focus-visible{outline-color:Highlight;}body .outline .is-active .tree-item-inner{text-decoration:underline;}}
+/* Popovers use paper, never light text inherited from the chrome or a native dark-mode input against a light edition. */
+body :is(.menu,.modal,.suggestion-container,.popover,.prompt){--background-secondary:var(--p-note);--background-secondary-alt:var(--p-note);--text-normal:var(--p-ink);--text-muted:var(--p-muted);--interactive-normal:var(--p-paper);--interactive-hover:var(--p-note);--interactive-accent:var(--p-link);--text-on-accent:var(--p-paper);background-color:var(--p-paper);color:var(--p-ink);}
+body :is(.menu,.modal,.prompt) :is(input,textarea,select){background:var(--p-note);color:var(--p-ink);}
+body .mod-root :is(.cm-inline-code,code){color:var(--p-ink);}
+body .mod-right-split .outline .tree-item-self:is(.is-active,.mod-active,[aria-current="true"],[aria-selected="true"]){background-color:transparent;color:var(--p-locate);}
+body .markdown-rendered .callout .callout-title .svg-icon {color:currentColor;}
+body .markdown-rendered .callout:is([data-callout="warning"],[data-callout="danger"],[data-callout="failure"],[data-callout="caution"]) .callout-title .svg-icon{color:rgb(var(--callout-color));}
+@media(max-width:700px){.markdown-reading-view .markdown-rendered blockquote {max-inline-size:100%;margin-inline-end:0;}.markdown-source-view,.markdown-preview-view{--file-margins:1.15rem;}}
+
+/* Native 1.15.1 uses dedicated tokens for the window caption and vault switcher, not --text-muted. */
+body .titlebar .titlebar-text {opacity:1;}
+body .workspace-sidedock-vault-profile {--vault-profile-color:var(--p-chromeMuted);--vault-profile-color-hover:var(--p-chromeInk);}

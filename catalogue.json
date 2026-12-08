@@ -1,0 +1,209 @@
+[
+  {
+    "name": "Folio Aqua Millennium II",
+    "family": "apple",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "generated",
+    "cssSHA": "ab488562fe3a4a413f3edf1c5d13e7dce9ec97c8670f1a423b4230810d224e2f",
+    "manifestSHA": "a543118b4cb856065637c474eb4d923a0efa142d4b6f21d3a57e8b820752fdbd"
+  },
+  {
+    "name": "Folio Chromac II - Blueberry",
+    "family": "apple",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "generated",
+    "cssSHA": "e9266e9d91f450caffdfa8d89ec517298cdcdda0ab8dfceab68b6171ba7f17a1",
+    "manifestSHA": "d31614496872a79b0c94e27269dc2548eb7c4e22ac9bdf9759f736462ca7398f"
+  },
+  {
+    "name": "Folio Chromac II - Bondi Blue",
+    "family": "apple",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "generated",
+    "cssSHA": "238fc285423ec98587d94a9492ac45baf52980bb54b6afc73a4c7c6586f68d16",
+    "manifestSHA": "cb5d9e2161456de933369d21806fdc66be98c121c4e4f4e40f91aff456be4fe5"
+  },
+  {
+    "name": "Folio Chromac II - Grape",
+    "family": "apple",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "generated",
+    "cssSHA": "59f0631fc3e05334281785cfa578d165eb41e0078f44ad985bacfd3fd510953f",
+    "manifestSHA": "22309a9e8b8c7fa523462ccf457418de2d1f816bfecbf12ff7ae31e975f084ab"
+  },
+  {
+    "name": "Folio Chromac II - Lime",
+    "family": "apple",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "generated",
+    "cssSHA": "8d8b2bf61e2a4e1cd6a72c71f81dc313e5277b39e254ccfc9b881ad34571a95a",
+    "manifestSHA": "fddae0239eeef3f9675fe8e564ff65d44e2b0db8918833386d79d51e4d758a26"
+  },
+  {
+    "name": "Folio Chromac II - Strawberry",
+    "family": "apple",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "generated",
+    "cssSHA": "2663475ef8cf996e123f77bf535b55362c9be266baa85c46e60ff0e84eb62e42",
+    "manifestSHA": "aa90eebd5428b574830998f31671af19ee72e2ba6891c53f11269e8ac9c25ee7"
+  },
+  {
+    "name": "Folio Chromac II - Tangerine",
+    "family": "apple",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "generated",
+    "cssSHA": "c0e4f2dc0296ba6a15005dbb8db73ea864f942dd1e0dde487d7aebceaeeacf16",
+    "manifestSHA": "09eb6f0408dfb75cf437ba532d9b013c07db48ec8de672b3d0a4e4b201d97b8a"
+  },
+  {
+    "name": "Folio Graphite II",
+    "family": "apple",
+    "study": false,
+    "version": "0.2.2",
+    "kind": "generated",
+    "cssSHA": "b75050ebff4536baac282fbbd1d270bd728c395a4bdc389908fc3a02996ccca3",
+    "manifestSHA": "b2e275da923b40251385e36325144d3419040c22ba91335fe7cb43d35faa7033"
+  },
+  {
+    "name": "Folio Gotham 87 - Night Windows",
+    "family": "painted",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "generated",
+    "cssSHA": "14221f62939ffe5be36eb8e6d0f064ba4120c8fb533787191838c7f11ba2b5ec",
+    "manifestSHA": "d4f2bedc916d6fe96e69ec515ac61dfd785f29e9577d26224f90406f57652434"
+  },
+  {
+    "name": "Folio Gotham 87 - Rain Ledger",
+    "family": "painted",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "generated",
+    "cssSHA": "407f22995aa936fcde9f69b0216e6f8dc1b149428af4879aa56d11b3490ecad4",
+    "manifestSHA": "46733bf6981bc0e688f0e7dacc3fa8cd32f1b28157cb28082dd57149224228f7"
+  },
+  {
+    "name": "Folio Gotham 87 - Street Level",
+    "family": "painted",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "generated",
+    "cssSHA": "0c33a6bf273588f83fab310682cfd34fa2d1832a68b4eed8079db0692c7c2e0e",
+    "manifestSHA": "93bf3fbd506b89cc364c51064cef97c3023910fb2fe4b739d3758078b5b9c794"
+  },
+  {
+    "name": "Folio Varley 86 - Afterimage",
+    "family": "painted",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "generated",
+    "cssSHA": "555c3dbc65be792a009eac1490ab085d3821f408f40b7b311a4d31a72a11930e",
+    "manifestSHA": "a05a94b4942d41715404a3029a4b493195037680ff3c079ff8614b9182a0737b"
+  },
+  {
+    "name": "Folio Varley 86 - Broadcast",
+    "family": "painted",
+    "study": false,
+    "version": "0.2.2",
+    "kind": "generated",
+    "cssSHA": "37c3062823e587b0ff2829df9f28e6d377cf0ef24a1941b7a9b6a81b0d6a971f",
+    "manifestSHA": "00e29bef345a3e72ad83487aac0f60ba8c658ad5a5f0ba54d68f129ff6e3337f"
+  },
+  {
+    "name": "Folio Varley 86 - Signal Cut",
+    "family": "painted",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "generated",
+    "cssSHA": "2f54303dcb6de7a1764d67fdf63989d52ac5b87eb9236f0da904516005d6eac4",
+    "manifestSHA": "a1c9df15c45f3ce9ec93d58d0bb01aaf875981c90a0a6a28dd50e7306650e0de"
+  },
+  {
+    "name": "Folio Gazette — Evening Edition",
+    "family": "ink",
+    "study": false,
+    "version": "0.2.0",
+    "kind": "standalone",
+    "cssSHA": "be2a975357175c80277c9c08e1abfdd01e106be37894961e6a78e3984db48c92",
+    "manifestSHA": "a0f66b3ba6c8090445144b13da50a9555b8527dfe12625771bf7fc011e022f74"
+  },
+  {
+    "name": "Folio Neue Grafik — Bildregister",
+    "family": "ink",
+    "study": false,
+    "version": "0.2.0",
+    "kind": "standalone",
+    "cssSHA": "d0ab56fe7364f5fcd30918b83d232a9278e7e550bfab10326499d0b33f0aba05",
+    "manifestSHA": "e7723cbe8f8ed6af1d3f08f2f0cad8d50f6447de55fd8e74a71d2962d919df97"
+  },
+  {
+    "name": "Folio Typescript — Studio 22",
+    "family": "ink",
+    "study": false,
+    "version": "0.2.0",
+    "kind": "standalone",
+    "cssSHA": "74926271939c3a2c4680bc9c1097747c901d4a9269663d53fea1e01a8aeb1c63",
+    "manifestSHA": "a184c2909594c059058e931b330e382a06a1a9199755a185cfbf016d33df6bce"
+  },
+  {
+    "name": "Folio Absolute - Aperture",
+    "family": "pure",
+    "study": false,
+    "version": "0.2.0",
+    "kind": "generated",
+    "cssSHA": "3d173260e41c954e3bc345312ac8abf4a06e1c6c0eeedf7b19d520856121f3f0",
+    "manifestSHA": "fb3b276f00f4aa3b0b97205bd70e096694ab18e3a80df905fdaffe67d566f74e"
+  },
+  {
+    "name": "Folio Absolute - Interval",
+    "family": "pure",
+    "study": false,
+    "version": "0.2.0",
+    "kind": "generated",
+    "cssSHA": "1b0851f8df861166c227aa06cdccf03f13964467e0f68c8b57d1eca9b079ad61",
+    "manifestSHA": "ba5fbde73b2632083f6817415c178ef2fddb1367975f32ad2181aa9e7d73f205"
+  },
+  {
+    "name": "Folio Absolute - Value Scale",
+    "family": "pure",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "generated",
+    "cssSHA": "a63835c3472241e4c2c5c4659d1a6f3be0bc65ec6fce2ed2555e7f7921a2db56",
+    "manifestSHA": "538ffa6996a5c12240984587960b77b25f47101c1a1a5c630264f575b9fd885a"
+  },
+  {
+    "name": "Folio Klein",
+    "family": "pure",
+    "study": false,
+    "version": "0.2.1",
+    "kind": "standalone",
+    "cssSHA": "2781203e65871260066536588ed262d56ff28b5d7b94f7713c9a33f7011160d4",
+    "manifestSHA": "f7d6544a718a5d102b2a4c456f3ebd6462f46cdd352a07a62e1abc537c664f87"
+  },
+  {
+    "name": "Folio Titanium Deck",
+    "family": "apple",
+    "study": true,
+    "version": "0.1.0",
+    "kind": "standalone",
+    "cssSHA": "d2accc407f28471f1e53d017422e8f3b92f270b1929eb3a52c22540a1cdddadc",
+    "manifestSHA": "4cd0092252e41b89175306709759708eee230ee33b0f2de9ac428088adad6f9d"
+  },
+  {
+    "name": "Folio Gazette — Column Measure",
+    "family": "ink",
+    "study": true,
+    "version": "0.2.1",
+    "kind": "overlay",
+    "cssSHA": "cf1c1fdcebd5716373b287846ea7dd6d7d6455c90bf06a65a42627e6796501df",
+    "manifestSHA": "73765d88da586d88d3eef34929ccf505d0925f488c0bcc484425e39e662be8f0"
+  }
+]

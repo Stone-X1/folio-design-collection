@@ -1,0 +1,332 @@
+/* Folio II: Klein, the Ultramarine Aperture. Independent light edition.
+   Global text size and editor leading remain native. No remote dependencies. */
+.theme-light {
+  --kl-paper: #F7FAFF;
+  --kl-edit: #EEF5FA;
+  --kl-chrome: #DFEAF3;
+  --kl-outline-plane: #EDF4FA; /* global secondary alt remains light in dialogs */
+  --kl-rail: #2030AD;
+  --kl-rail-hover: #374ABD;
+  --kl-rail-ink: #F7FAFF;
+  --kl-rail-quiet: #D1D9FF;
+  --kl-locate: #F7F9FF;
+  --kl-ink: #152239;
+  --kl-secondary: #40516B;
+  --kl-quiet: #4E6076;
+  --kl-blue: #2030AD;
+  --kl-blue-hover: #152981;
+  --kl-selected: #D8E1FF;
+  --kl-hover: #E2ECFA;
+  --kl-edge: #CFD8E4;
+  --kl-strong-edge: #758CA9;
+  --kl-warning: #842F15;
+  --kl-warning-surface: #FFF0E5;
+  --kl-info: #164C66;
+  --kl-info-surface: #E6F3FA;
+  --kl-good: #185449;
+  --kl-good-surface: #E3F5EF;
+
+  --background-primary: var(--kl-paper);
+  --background-primary-alt: var(--kl-edit);
+  --background-secondary: var(--kl-chrome);
+  --background-secondary-alt: var(--kl-outline-plane);
+  --background-modifier-border: var(--kl-edge);
+  --background-modifier-border-hover: var(--kl-strong-edge);
+  --background-modifier-border-focus: var(--kl-blue);
+  --background-modifier-hover: var(--kl-hover);
+  --text-normal: var(--kl-ink);
+  --text-muted: var(--kl-secondary);
+  --text-faint: var(--kl-quiet);
+  --text-accent: var(--kl-blue);
+  --text-accent-hover: var(--kl-blue-hover);
+  --text-on-accent: #FFFFFF;
+  --text-error: var(--kl-warning);
+  --text-selection: var(--kl-selected);
+  --text-highlight-bg: #E6EDFF;
+  --interactive-accent: var(--kl-blue);
+  --interactive-accent-hover: var(--kl-blue-hover);
+  --link-color: var(--kl-blue);
+  --link-color-hover: var(--kl-blue-hover);
+  --link-external-color: var(--kl-blue);
+  --link-external-color-hover: var(--kl-blue-hover);
+  --tabs-container-background: var(--kl-chrome);
+  --tab-container-background: var(--kl-chrome);
+  --tab-background-active: var(--kl-paper);
+  --tab-text-color: var(--kl-secondary);
+  --tab-text-color-focused: var(--kl-secondary);
+  --tab-text-color-focused-active-current: var(--kl-ink);
+  --tab-outline-color: transparent;
+  --tab-outline-width: 0px;
+  --tab-curve: 0px;
+  --tab-radius: 0px;
+  --tab-radius-active: 0px;
+  --tab-divider-color: var(--kl-edge);
+  --titlebar-background: var(--kl-rail);
+  --titlebar-background-focused: var(--kl-rail);
+  --titlebar-text-color: var(--kl-rail-quiet);
+  --titlebar-text-color-focused: var(--kl-rail-ink);
+  --scrollbar-thumb-bg: #8EA5C1;
+  --scrollbar-active-thumb-bg: #637E9E;
+  --input-focus-border-color: var(--kl-blue);
+  --input-focus-outline: 2px solid var(--kl-blue);
+  --table-border-color: var(--kl-edge);
+  --table-header-background: var(--kl-edit);
+  --table-header-color: var(--kl-ink);
+  --table-row-background-hover: var(--kl-hover);
+  --bases-table-container-border-width: 0px;
+  --bases-embed-border-width: 0px;
+  --bases-table-header-background: var(--kl-edit);
+  --bases-table-header-background-hover: var(--kl-hover);
+  --bases-table-cell-background-active: var(--kl-selected);
+  --bases-cards-background: var(--kl-paper);
+  --bases-cards-border-color: var(--kl-edge);
+  --bases-cards-radius: 2px;
+  --bases-cards-shadow: none;
+
+  --font-interface-theme: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-text-theme: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  --font-monospace-theme: "SFMono-Regular", Consolas, Menlo, monospace;
+}
+
+/* The files are a plane, not a series of card-shaped controls. */
+.theme-light .workspace-split.mod-left-split,
+.theme-light .workspace-split.mod-left-split .workspace-tab-header-container,
+.theme-light .workspace-leaf-content[data-type="file-explorer"] {
+  --background-primary: var(--kl-rail);
+  --background-secondary: var(--kl-rail);
+  --background-secondary-alt: var(--kl-rail);
+  --tab-container-background: var(--kl-rail);
+  --tab-background-active: var(--kl-rail-hover);
+  --tab-text-color: var(--kl-rail-quiet);
+  --tab-text-color-focused: var(--kl-rail-ink);
+  --tab-text-color-focused-active-current: var(--kl-rail-ink);
+  --background-modifier-hover: var(--kl-rail-hover);
+  --icon-color: var(--kl-rail-quiet);
+  --icon-color-hover: var(--kl-rail-ink);
+  --text-normal: var(--kl-rail-ink);
+  --text-muted: var(--kl-rail-quiet);
+  --text-faint: var(--kl-rail-quiet);
+  background-color: var(--kl-rail);
+  color: var(--kl-rail-ink);
+}
+.theme-light [data-type="file-explorer"] {
+  --nav-item-color: var(--kl-rail-ink);
+  --nav-item-color-hover: var(--kl-rail-ink);
+  --nav-item-color-active: var(--kl-ink);
+  --nav-item-background-hover: var(--kl-rail-hover);
+  --nav-item-background-active: var(--kl-locate);
+  --nav-item-children-padding-start: 8px;
+  --nav-indentation-guide-color: transparent;
+}
+.theme-light [data-type="file-explorer"] :is(.nav-file-title,.nav-folder-title) {
+  color: var(--kl-rail-ink);
+  border-radius: 2px;
+}
+.theme-light [data-type="file-explorer"] :is(.nav-file-title,.nav-folder-title):hover {
+  background-color: var(--kl-rail-hover);
+}
+.theme-light [data-type="file-explorer"] .nav-file-title.is-active {
+  color: var(--kl-ink);
+  background-color: var(--kl-locate);
+  font-weight: 650;
+}
+.theme-light [data-type="file-explorer"] .nav-file-title.is-active :is(.nav-file-title-content,.nav-file-tag) {
+  color: inherit;
+}
+
+/* The open tab continues into the document; the outline uses a quieter plane. */
+.theme-light .mod-root .workspace-tab-header.is-active {
+  background-color: var(--kl-paper);
+  color: var(--kl-ink);
+}
+.theme-light .workspace-split.mod-right-split,
+.theme-light [data-type="outline"] .view-content {
+  background-color: var(--kl-outline-plane);
+}
+.theme-light [data-type="outline"] :is(.tree-item-self,.outline-heading-link):hover {
+  background-color: var(--kl-hover);
+}
+.theme-light [data-type="outline"] :is(.tree-item-self.is-active,[aria-current="location"]) {
+  color: var(--kl-blue-hover);
+  background-color: var(--kl-selected);
+  font-weight: 650;
+}
+.theme-light [data-type="outline"] :is(.tree-item-self,.tree-item-inner,.outline-heading-link) { text-decoration: none; }
+
+.theme-light :is(.markdown-preview-view,.markdown-source-view) { --file-line-width: 700px; }
+.theme-light .markdown-preview-view {
+  --line-height-normal: 1.76;
+  --p-spacing: 1em;
+  --heading-spacing: 1.35em;
+  --h1-size: 2em;
+  --h2-size: 1.5em;
+  --h3-size: 1.22em;
+  --h1-weight: 720;
+  --h2-weight: 670;
+  --h3-weight: 645;
+  --h1-line-height: 1.22;
+  --h2-line-height: 1.38;
+  --h3-line-height: 1.42;
+  background-color: var(--kl-paper);
+  color: var(--kl-ink);
+}
+.theme-light .markdown-source-view {
+  --background-primary: var(--kl-edit);
+  --text-normal: var(--kl-ink);
+  background-color: var(--kl-edit);
+  color: var(--kl-ink);
+}
+.theme-light .markdown-source-view .cm-editor { background-color: var(--kl-edit); }
+.theme-light :is(.markdown-preview-view,.markdown-source-view) :lang(zh) {
+  line-break: strict;
+  letter-spacing: normal;
+  word-break: normal;
+}
+.theme-light :is(.markdown-preview-view,.markdown-source-view) a {
+  text-underline-offset: .16em;
+}
+.theme-light .callout {
+  --callout-radius: 2px;
+  --callout-border-width: 0px;
+  --callout-color: 22, 76, 102;
+  background-color: var(--kl-info-surface);
+  color: var(--kl-ink);
+}
+.theme-light .callout[data-callout="warning"] {
+  --callout-color: 132, 47, 21;
+  background-color: var(--kl-warning-surface);
+}
+.theme-light .callout[data-callout="tip"] {
+  --callout-color: 24, 84, 73;
+  background-color: var(--kl-good-surface);
+}
+
+/* Narrow tables wrap without squeezing type. Six+ columns or the proven
+   note cssclasses: [pale-wide-table] opt in to local scrolling instead. */
+.theme-light .markdown-reading-view .markdown-preview-sizer > .el-table {
+  max-inline-size: 100%;
+  min-inline-size: 0;
+  overflow-x: auto;
+}
+.theme-light .markdown-reading-view .markdown-preview-sizer > .el-table > table {
+  inline-size: 100%;
+  min-inline-size: 0;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.theme-light .markdown-reading-view .markdown-preview-sizer > .el-table > table :is(th,td) {
+  padding: .46em .72em;
+  border: 0;
+  border-block-end: 1px solid var(--kl-edge);
+  vertical-align: top;
+}
+.theme-light .markdown-reading-view .markdown-preview-sizer > .el-table > table th {
+  background-color: var(--kl-edit);
+  border-block-end-color: var(--kl-strong-edge);
+  color: var(--kl-ink);
+  font-weight: 650;
+}
+.theme-light .markdown-reading-view .markdown-preview-sizer > .el-table > table :is(th,td):not([align],[style*="text-align"]) {
+  text-align: start;
+}
+.theme-light .markdown-reading-view .markdown-preview-sizer > .el-table > table:has(> thead > tr > th:nth-child(6)),
+.theme-light .markdown-reading-view .markdown-preview-view.pale-wide-table .markdown-preview-sizer > .el-table > table {
+  min-inline-size: max(100%, 46rem);
+}
+.theme-light .markdown-source-view .cm-editor .cm-table-widget {
+  max-inline-size: 100%;
+  overflow-x: auto;
+}
+.theme-light .markdown-source-view .cm-editor .cm-table-widget table:has(> thead > tr > th:nth-child(6)) {
+  min-inline-size: 46rem;
+}
+
+/* Keyboard focus is a distinct boundary, not a color-only state. */
+.theme-light :is(a,button,summary,input,.tree-item-self,.nav-file-title,.nav-folder-title,.el-table,.workspace-tab-header):focus-visible {
+  outline: 2px solid var(--kl-blue);
+  outline-offset: 2px;
+}
+.theme-light .mod-left-split :is(button,.nav-file-title,.nav-folder-title,.workspace-tab-header):focus-visible {
+  outline-color: var(--kl-locate);
+  outline-offset: 1px;
+}
+.theme-light .mod-left-split .nav-file-title.is-active:focus-visible {
+  outline-color: var(--kl-blue-hover);
+  outline-offset: -3px;
+}
+@media (forced-colors: active) {
+  .theme-light :is(a,button,summary,input,.tree-item-self,.nav-file-title,.nav-folder-title,.el-table,.workspace-tab-header):focus-visible {
+    outline-color: Highlight;
+  }
+  .theme-light .mod-left-split .nav-file-title.is-active { outline: 1px solid Highlight; }
+}
+@media print {
+  .theme-light .markdown-reading-view .markdown-preview-sizer > .el-table { overflow-x: visible; }
+  .theme-light .markdown-reading-view .markdown-preview-sizer > .el-table > table { min-inline-size: 0; }
+}
+
+/* The blue is a field that wraps the page. The outline is the other cut
+   face of that same field, not a second independently tinted sidebar. */
+.theme-light :is(.workspace-ribbon,.workspace-split.mod-right-split,
+  .workspace-split.mod-right-split .workspace-tab-header-container,
+  .workspace-split.mod-right-split .workspace-leaf-content,
+  .workspace-split.mod-right-split .view-content,
+  .workspace-split.mod-left-split .nav-header) {
+  --background-primary: var(--kl-rail); --background-secondary: var(--kl-rail);
+  --background-secondary-alt: var(--kl-rail); --text-normal: var(--kl-rail-ink);
+  --text-muted: var(--kl-rail-quiet); --text-faint: var(--kl-rail-quiet);
+  --background-modifier-hover: var(--kl-rail-hover);
+  --nav-item-color: var(--kl-rail-quiet); --nav-item-color-active: var(--kl-rail-ink);
+  --icon-color: var(--kl-rail-quiet); --icon-color-hover: var(--kl-rail-ink);
+  --tab-text-color: var(--kl-rail-quiet); --tab-text-color-focused-active-current: white;
+  --tab-background-active: var(--kl-rail-hover);
+  background-color: var(--kl-rail); color:var(--kl-rail-ink);
+}
+.theme-light [data-type="outline"] :is(.tree-item-self,.outline-heading-link) {
+  color:var(--kl-rail-quiet); border-radius:0; background:transparent;
+}
+.theme-light [data-type="outline"] :is(.tree-item-self,.outline-heading-link):hover {
+  color:white; background:var(--kl-rail-hover);
+}
+.theme-light [data-type="outline"] :is(.tree-item-self.is-active,[aria-current="location"]) {
+  color:white; font-weight:720; background:transparent;
+  box-shadow:inset 2px 0 0 currentColor;
+}
+.theme-light .workspace-split.mod-right-split :focus-visible {outline-color:white;}
+.theme-light :is(.markdown-preview-view,.markdown-source-view) {
+  --inline-title-color:var(--kl-rail); --inline-title-weight:740;
+  --inline-title-size:clamp(2em,3.1vw,2.85em);
+  --h1-color:var(--kl-ink); --h2-color:var(--kl-ink);
+}
+.theme-light .inline-title {text-wrap:balance;letter-spacing:-.032em;}
+.theme-light .inline-title:lang(zh) {letter-spacing:normal;}
+.theme-light .mod-root .workspace-tab-header-container {background:var(--kl-rail);}
+.theme-light .mod-root .workspace-tab-header:not(.is-active) {
+  --tab-text-color:var(--kl-rail-quiet); --tab-text-color-focused:var(--kl-rail-quiet);
+}
+.theme-light .mod-root .workspace-tab-header-container :is(.workspace-tab-header-new-tab,.workspace-tab-header-tab-list) {--icon-color:var(--kl-rail-quiet);--icon-color-hover:white;}
+.theme-light .mod-root .workspace-tab-header.is-active {background-color:var(--kl-paper);}
+.theme-light [data-type="file-explorer"] .nav-file-title.is-active {border-radius:0;}
+.theme-light .mod-root .view-header-title {font-weight:620;}
+.theme-light [data-type="outline"] .tree-item-children {border-inline-start-width:0;}
+/* No pigment texture is painted onto a physical image or equation. */
+@media(max-width:640px) {.theme-light .inline-title {--inline-title-size:2em;}}
+
+/* 1.15.1 resolves these tokens on body before inheriting the sidebar colors.
+   Bind the foreground where its actual surface is known, not in dialogs or paper. */
+.theme-light :is(.workspace-split.mod-left-split,.workspace-split.mod-right-split,
+    .workspace-ribbon.mod-primary,.sidebar-toggle-button) {
+  --nav-collapse-icon-color: var(--kl-rail-quiet);
+  --nav-collapse-icon-color-collapsed: var(--kl-rail-quiet);
+  --icon-color: var(--kl-rail-quiet);
+  --icon-color-hover: var(--kl-rail-ink);
+  --icon-color-focused: var(--kl-rail-ink);
+  --icon-color-active: var(--kl-rail-ink);
+  --icon-opacity: .96;
+  --tab-text-color-focused-active: var(--kl-rail-ink);
+  --tab-text-color-active: var(--kl-rail-ink);
+}
+.theme-light .workspace-sidedock-vault-profile {
+  --vault-profile-color: var(--kl-rail-quiet);
+  --vault-profile-color-hover: var(--kl-rail-ink);
+}
