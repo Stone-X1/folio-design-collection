@@ -1,29 +1,34 @@
 # Folio — The Design Collection
 
-**An Anthology of Visual Languages** · Independent reading and writing environments for Obsidian. This source edition covers **Phase II (Masterworks): 21 theme editions and two optional studies.** Each install is ordinary CSS and a manifest, not a plugin. Earlier studies and private project history are not needed to build it.
+*An Anthology of Visual Languages* · Independent reading and writing themes for Obsidian.
 
-## Try Folio without touching your notes
+The same note can sit on the pale face of a translucent computer, in the close-set columns of a newspaper, or inside a nearly colourless register. Folio changes the relationship between the page and the surrounding workspace, not the text of the note. Each edition is an ordinary Obsidian theme: a manifest and CSS, with no plugin required.
 
-You need Python 3.9+; for the native preview, install Obsidian separately. No package installation, network access or community plugin is required for these commands:
+**[Choose an edition](docs/editions.md)** · [Source and versions](catalogue.json) · [Contributing](CONTRIBUTING.md)
 
-    python3 tools/folio.py check
-    python3 tools/folio.py demo --edition "Folio Aqua Millennium II" --out ../folio-sample-aqua
+## Open a sample, not your own vault
 
-In Obsidian choose **Open folder as vault** and pick the newly generated folder. Open **Start Here**. Follow the link to the Chinese maths page; compare Reading and Live Preview, expand the outline, then narrow the centre pane. Each demonstration uses a **new, nonexistent destination**. The two notes and geometric plate are purpose-written fictional material, not a personal vault. There are no screenshots in this release tree.
+From the root of this checkout, with Python 3.9+ and Obsidian installed separately:
 
-## Build and install
+```sh
+python3 tools/folio.py demo --edition "Folio Aqua Millennium II" --out ../folio-sample-aqua
+```
 
-    python3 tools/folio.py build
+In Obsidian choose **Open folder as vault** and select the new folder. Read *Start Here*, then follow *The folded sheet* to a Chinese passage, a displayed formula and a wide table. Open the outline beside it. Switch from Reading to Live Preview and drag the divider: the column, the formula and the table make better points of comparison than a splash screen. To try another edition, use its exact name from the guide and a new output folder.
 
-In `dist/` are 23 installable ZIPs and `SHA256SUMS`. Every ZIP contains a single theme folder with `manifest.json`, `theme.css` and its MIT notice. To install manually, extract that theme folder to a **test vault's** `.obsidian/themes/`, then select the matching name in Appearance. To revert, select Default or a previously installed theme. Do not overwrite an existing same-name theme without saving it first.
+The [sample vault](demo/Folio%20Sample) is fictional. Its single geometric [plate](demo/Folio%20Sample/Plates/Margin%20study.svg) is an illustration **inside** a note, not a screenshot of the theme. This public tree has no native screenshot gallery. The demo runs in your copy of Obsidian; the build checks below do not render the interface.
 
-## Which edition?
+## Install a single edition
 
-- **Aqua Millennium II** sets a pale page against glass controls. **Graphite II** turns the outer ribbon into a dark instrument strip. Six **Chromac II** variants have separate material recipes. **Titanium Deck** is an optional study, not a historical reconstruction of Graphite software.
-- **Varley 86 / Gotham 87** offer six compositions. Compare the relation between paper and the perimeter rather than looking for a character illustration. Procedural grain is off by default.
-- **Gazette, Neue Grafik, Typescript** explore newspaper hierarchy, an asymmetric image register, and a machine-writing surface. **Column Measure** is the optional narrow-column alternative to Evening Edition.
-- **Absolute** uses relative brightness rather than ornament; Interval, Aperture and Value Scale are separate treatments. **Klein** gives the blue field to the surrounding space. The demo generator opens Aperture in dark mode. Unsupported inverse appearances are not separate finished designs.
+```sh
+python3 tools/folio.py check
+python3 tools/folio.py build
+```
 
-Find exact names, versions and the locked implementation digests in [catalogue.json](catalogue.json). See [Taking over Folio](CONTRIBUTING.md), the [changelog](CHANGELOG.md) and [source and rights notes](PROVENANCE.md). The [MIT license](LICENSE) covers this project's original code and associated documentation, not external references, branding or the host app.
+The first command reproduces and reopens every package twice. The second writes one ZIP per edition and a SHA-256 list to `dist/`. Extract just the theme folder you want under a test vault's `.obsidian/themes/`; select its full name in **Settings → Appearance**. To revert, select **Default** or your former theme. Keep a copy before replacing an existing theme with the same name.
 
-**Verification:** Every CSS file and manifest reproduced here matches the previously inspected theme fingerprint. The ZIPs are built twice and reopened by the check. The new demo is a generated sample, not proof of a new native test. Physical key/mouse and IME behaviour, OS menus, all selection edges, third-party plugins and cross-platform font rendering are not asserted to pass.
+## What's in this release?
+
+The public **Masterworks** source includes 21 editions and two optional studies. The [edition guide](docs/editions.md) distinguishes the siblings, including the six Chromac materials, and links to the specific styles that make each one different. Later design trials are not part of this release simply because they share a name.
+
+For maintainers: [which source to edit and how to update a lock](CONTRIBUTING.md), [release notes](CHANGELOG.md), [provenance](PROVENANCE.md), [MIT licence](LICENSE). Hashes attest to the packaged files, not artistic approval or native compatibility. Physical keyboard and IME input, selection seams, native menus, plugin interactions and platform font rendering still need review on the intended setup.
