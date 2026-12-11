@@ -6,5 +6,6 @@
 - Exposes the Apple build bases as ordinary source inputs, rather than requiring a private history tag.
 - Adds a dependency-free reproducible Python build with archive read-back, a fictional bilingual demo and a maintainer guide.
 - Includes the project's MIT notice with its original source and every independently installable theme.
+- Keeps the Graphite II reading column from jumping in width when both macOS sidebars are open, without changing saved sidebar sizes.
 
 No public release tag or community-market submission is implied by this snapshot.

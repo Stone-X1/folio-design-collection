@@ -63,3 +63,10 @@ body.theme-light:not(.is-mobile) .workspace-ribbon:is(.mod-primary,.mod-left) :i
 @media (forced-colors:active),(prefers-contrast:more){
  body.theme-light:not(.is-mobile) .workspace-ribbon:is(.mod-primary,.mod-left) :is(.side-dock-ribbon-action,.side-dock-actions .clickable-icon){color:ButtonText;background:ButtonFace;}
 }
+
+/* Keep a usable reading column while both macOS docks are open. Limit
+   their rendered widths, never their saved sizes or resize handles. */
+body.mod-macos .workspace.is-left-sidedock-open.is-right-sidedock-open >
+  :is(.workspace-split.mod-left-split, .workspace-split.mod-right-split) {
+  max-width: max(146px, calc((100vw - 580px) / 2));
+}
