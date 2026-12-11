@@ -1,6 +1,6 @@
 # Choose an edition
 
-These are the packages in the public source release. The descriptions highlight differences you can test; they are not native screenshot captions. Click a version number for the implementation or specification. Copy an exact edition name into this command, and choose an output folder that does not yet exist.
+These are the packages in the public source snapshot. The descriptions highlight differences you can test; they are not native screenshot captions. Click a version number for the implementation or specification. Copy an exact edition name into this command, and choose an output folder that does not yet exist.
 
 ```sh
 python3 tools/folio.py demo --edition "Folio Gazette — Evening Edition" --out ../folio-sample-gazette
