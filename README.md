@@ -27,8 +27,8 @@ python3 tools/folio.py build
 
 The first command reproduces and reopens every package twice. The second writes one ZIP per edition and a SHA-256 list to `dist/`. Extract just the theme folder you want under a test vault's `.obsidian/themes/`; select its full name in **Settings → Appearance**. To revert, select **Default** or your former theme. Keep a copy before replacing an existing theme with the same name.
 
-## What's in this release?
+## What can I build from this checkout?
 
-The public **Masterworks** source includes 21 editions and two optional studies. The [edition guide](docs/editions.md) distinguishes the siblings, including the six Chromac materials, and links to the specific styles that make each one different. Later design trials are not part of this release simply because they share a name.
+The public **Masterworks** snapshot builds 21 editions and two optional studies. These are installable from source; the count is not a count of themes tested in native Obsidian. The [edition guide](docs/editions.md) distinguishes the siblings, including the six Chromac materials, and links to the specific styles that make each one different. Later design trials are not included simply because they share a name. To identify the exact edition behind a preview or bug report, [compare its installed files with this catalogue](docs/check-an-edition.md).
 
 For maintainers: [which source to edit and how to update a lock](CONTRIBUTING.md), [release notes](CHANGELOG.md), [provenance](PROVENANCE.md), [MIT licence](LICENSE). Hashes attest to the packaged files, not artistic approval or native compatibility. Physical keyboard and IME input, selection seams, native menus, plugin interactions and platform font rendering still need review on the intended setup.
