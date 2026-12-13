@@ -78,3 +78,16 @@ body.mod-macos .workspace.is-left-sidedock-open.is-right-sidedock-open >
   :is(.workspace-split.mod-left-split, .workspace-split.mod-right-split) {
   max-width: max(146px, calc((100vw - 580px) / 2));
 }
+
+/* In a split editor the current group remains identifiable even if the
+   window is not key. Preserve the Register cap edge and keyboard outline. */
+@media screen and (forced-colors:none) and (prefers-contrast:no-preference) {
+  body.theme-light.mod-macos:not(.is-mobile,.is-focused) .workspace .mod-root:has(.workspace-tabs ~ .workspace-tabs, .workspace-split)
+    .workspace-tabs.mod-active:not(.mod-stacked) > .workspace-tab-header-container .workspace-tab-header.is-active {
+    box-shadow:inset 0 2px #828286,0 -1px var(--graphite-edge);
+  }
+  body.theme-light.mod-macos.is-focused:not(.is-mobile) .workspace .mod-root:has(.workspace-tabs ~ .workspace-tabs, .workspace-split)
+    .workspace-tabs.mod-active:not(.mod-stacked) > .workspace-tab-header-container .workspace-tab-header.is-active {
+    box-shadow:inset 0 2px var(--graphite-secondary),0 -1px var(--graphite-edge);
+  }
+}

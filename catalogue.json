@@ -66,10 +66,10 @@
     "name": "Folio Graphite II",
     "family": "apple",
     "study": false,
-    "version": "0.2.3",
+    "version": "0.2.4",
     "kind": "generated",
-    "cssSHA": "08bc912f2ecb7471288194de14dc08126b853e0f27ac9061e95476b077109aec",
-    "manifestSHA": "7499df252e2667cac8b760fe4660b5d437048e475def58d2065e07851df816ac"
+    "cssSHA": "50fc28892d2004ccc25e27af8db2ccda854834fab1e36c9b4a06c8c7dea72ca5",
+    "manifestSHA": "09a4b595dc3d76b84639a79f02d004ebc53aca2ebda45f91a555458ef3812051"
   },
   {
     "name": "Folio Gotham 87 - Night Windows",
