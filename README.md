@@ -6,6 +6,12 @@ The same note can sit on the pale face of a translucent computer, in the close-s
 
 **[Choose an edition](docs/editions.md)** · [Source and versions](catalogue.json) · [Contributing](CONTRIBUTING.md)
 
+## See Folio in Obsidian
+
+[![Folio Aqua Millennium II running in Obsidian on macOS](https://github.com/Stone-X1/folio-design-collection/releases/download/masterworks-preview.1/folio-aqua.png)](https://github.com/Stone-X1/folio-design-collection/releases/download/masterworks-preview.1/folio-aqua.png)
+
+Folio Aqua Millennium II, captured in Obsidian 1.15.1 Reading view using the fictional sample vault. [Open full-size image](https://github.com/Stone-X1/folio-design-collection/releases/download/masterworks-preview.1/folio-aqua.png).
+
 ## Try it in five minutes
 
 You need Git, Python 3.9 or later, and [Obsidian](https://obsidian.md/download). No community plugins, accounts or existing notes are needed.
@@ -22,7 +28,7 @@ In Obsidian, select **Open folder as vault**, then choose `folio-sample-aqua`. T
 2. **Resize the page.** Open the outline and drag the sidebar boundary in and out. Watch how the writing column and table respond.
 3. **Compare another edition.** Run the demo generator again with `--edition "Folio Graphite II" --out ../folio-sample-graphite` and open the new vault. Both vaults use identical notes.
 
-This is a live, fictional [Obsidian demo](demo/Folio%20Sample), not a mock-up. The [geometric plate](demo/Folio%20Sample/Plates/Margin%20study.svg) is part of the demo note, not a screenshot. There is no public native screenshot gallery for this source snapshot. If the demo output folder already exists, choose another path; the generator won't overwrite it.
+This is a live, fictional [Obsidian demo](demo/Folio%20Sample), not a mock-up. The [geometric plate](demo/Folio%20Sample/Plates/Margin%20study.svg) is part of the demo note, not a screenshot. If the demo output folder already exists, choose another path; the generator won't overwrite it.
 
 ## Install an edition in another vault
 
