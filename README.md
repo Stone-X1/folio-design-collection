@@ -6,26 +6,40 @@ The same note can sit on the pale face of a translucent computer, in the close-s
 
 **[Choose an edition](docs/editions.md)** · [Source and versions](catalogue.json) · [Contributing](CONTRIBUTING.md)
 
-## Open a sample, not your own vault
+## Try it in five minutes
 
-From the root of this checkout, with Python 3.9+ and Obsidian installed separately:
+You need Git, Python 3.9 or later, and [Obsidian](https://obsidian.md/download). No community plugins, accounts or existing notes are needed.
 
 ```sh
+git clone https://github.com/Stone-X1/folio-design-collection.git
+cd folio-design-collection
 python3 tools/folio.py demo --edition "Folio Aqua Millennium II" --out ../folio-sample-aqua
 ```
 
-In Obsidian choose **Open folder as vault** and select the new folder. Read *Start Here*, then follow *The folded sheet* to a Chinese passage, a displayed formula and a wide table. Open the outline beside it. Switch from Reading to Live Preview and drag the divider: the column, the formula and the table make better points of comparison than a splash screen. To try another edition, use its exact name from the guide and a new output folder.
+In Obsidian, select **Open folder as vault**, then choose `folio-sample-aqua`. The builder has already selected the edition for this vault. Open **Start Here**, then **The folded sheet**. Try three things:
 
-The [sample vault](demo/Folio%20Sample) is fictional. Its single geometric [plate](demo/Folio%20Sample/Plates/Margin%20study.svg) is an illustration **inside** a note, not a screenshot of the theme. This public tree has no native screenshot gallery. The demo runs in your copy of Obsidian; the build checks below do not render the interface.
+1. **Compare reading and editing.** Switch between Reading view and Live Preview on the same page; look at the Chinese passage, displayed equation and wide table.
+2. **Resize the page.** Open the outline and drag the sidebar boundary in and out. Watch how the writing column and table respond.
+3. **Compare another edition.** Run the demo generator again with `--edition "Folio Graphite II" --out ../folio-sample-graphite` and open the new vault. Both vaults use identical notes.
 
-## Install a single edition
+This is a live, fictional [Obsidian demo](demo/Folio%20Sample), not a mock-up. The [geometric plate](demo/Folio%20Sample/Plates/Margin%20study.svg) is part of the demo note, not a screenshot. There is no public native screenshot gallery for this source snapshot. If the demo output folder already exists, choose another path; the generator won't overwrite it.
+
+## Install an edition in another vault
+
+Run from the cloned repository:
 
 ```sh
 python3 tools/folio.py check
 python3 tools/folio.py build
 ```
 
-The first command reproduces and reopens every package twice. The second writes one ZIP per edition and a SHA-256 list to `dist/`. Extract just the theme folder you want under a test vault's `.obsidian/themes/`; select its full name in **Settings → Appearance**. To revert, select **Default** or your former theme. Keep a copy before replacing an existing theme with the same name.
+`check` reproduces each ZIP twice and reopens it to verify the contents. `build` writes the ZIPs and `SHA256SUMS` to `dist/`.
+
+1. Pick an edition from the [edition guide](docs/editions.md) and extract that ZIP. It contains a folder named for the edition, with `manifest.json`, `theme.css` and a license notice.
+2. Copy **the extracted folder itself** into `.obsidian/themes/` in an Obsidian vault. For example, the CSS file for Aqua ends up at `.obsidian/themes/Folio Aqua Millennium II/theme.css`. Start with a test vault if you're unsure. In Finder, press **Command–Shift–.** to reveal `.obsidian`.
+3. In Obsidian, go to **Settings → Appearance** and select the edition. To revert, select **Default** or your previous theme. Back up any same-named theme directory before replacing it.
+
+These are manually installable themes, not listings in Obsidian's Community Themes browser. For reproducible builds, check out the same Git commit as the build you're comparing.
 
 ## What can I build from this checkout?
 
