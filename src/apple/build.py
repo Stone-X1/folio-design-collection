@@ -6,7 +6,7 @@ def baseline(path):
  return (HERE/'base'/path).read_bytes()
 def build(path,name,extra):
  out=HERE/'editions'/name;out.mkdir(parents=True,exist_ok=True)
- manifest=json.loads(baseline(path+'/manifest.json'));manifest.update(name=name,version='0.2.2' if name=='Folio Graphite II' else '0.2.1')
+ manifest=json.loads(baseline(path+'/manifest.json'));manifest.update(name=name,version='0.2.3' if name=='Folio Graphite II' else '0.2.1')
  (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
  (out/'theme.css').write_bytes(baseline(path+'/theme.css')+b'\n'+extra.encode())
 def src(p):return (HERE/'source'/p).read_text()
